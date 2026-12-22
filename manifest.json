@@ -1,0 +1,1282 @@
+{
+  "brand": [
+    "assets/brand/logo.png",
+    "assets/brand/logo2.png",
+    "assets/brand/book.png",
+    "assets/brand/homepage-clip-poster.png",
+    "assets/brand/pll_slide1.png",
+    "assets/brand/pll_slide2.png",
+    "assets/brand/pll_slide3.png",
+    "assets/brand/pll_slide4.png",
+    "assets/brand/pll_slide5.png",
+    "assets/brand/pll_slide6.png"
+  ],
+  "books": [
+    {
+      "id": "pll-book-gwachkath",
+      "category": "books",
+      "titleEn": "Gawachi Kath",
+      "titlePa": "گواچی کتھ",
+      "titleGu": "ਗੁਆਚੀ ਕਥ",
+      "authorEn": "Punjab Lok Lehar",
+      "authorPa": "پنجاب لوک لہر",
+      "authorGu": "ਪੰਜਾਬ ਲੋਕ ਲਹਿਰ",
+      "year": "PLL Edition",
+      "script": "Shahmukhi Punjabi",
+      "scriptPa": "شاہ مُکھی پنجابی",
+      "scriptGu": "ਸ਼ਾਹਮੁਖੀ ਪੰਜਾਬੀ",
+      "descEn": "Punjabi literary book published by Punjab Lok Lehar.",
+      "descPa": "Punjabi literary book published by Punjab Lok Lehar.",
+      "descGu": "Punjabi literary book published by Punjab Lok Lehar.",
+      "url": "assets/books/gwachkath.pdf",
+      "thumb": "assets/books/thumbs/gawachi.png",
+      "sizeKB": 1567
+    },
+    {
+      "id": "pll-book-kalbuliandi",
+      "category": "books",
+      "titleEn": "Kal Buliandi",
+      "titlePa": "کل بلندی",
+      "titleGu": "ਕੱਲ੍ਹ ਬੁਲੰਦੀ",
+      "authorEn": "Punjab Lok Lehar",
+      "authorPa": "پنجاب لوک لہر",
+      "authorGu": "ਪੰਜਾਬ ਲੋਕ ਲਹਿਰ",
+      "year": "PLL Edition",
+      "script": "Shahmukhi Punjabi",
+      "scriptPa": "شاہ مُکھی پنجابی",
+      "scriptGu": "ਸ਼ਾਹਮੁਖੀ ਪੰਜਾਬੀ",
+      "descEn": "Classic Punjabi prose and cultural study from Punjab Lok Lehar.",
+      "descPa": "Classic Punjabi prose and cultural study from Punjab Lok Lehar.",
+      "descGu": "Classic Punjabi prose and cultural study from Punjab Lok Lehar.",
+      "url": "assets/books/kalbuliandi.pdf",
+      "thumb": "assets/books/thumbs/kalbulandi.png",
+      "sizeKB": 2992
+    },
+    {
+      "id": "pll-book-dohlay",
+      "category": "books",
+      "titleEn": "Dohlay — Folk & Sufi Couplets",
+      "titlePa": "ڈوہڑے — لوک تے صوفی شاعری",
+      "titleGu": "ਦੋਹੜੇ — ਲੋਕ ਤੇ ਸੂਫ਼ੀ ਸ਼ਾਇਰੀ",
+      "authorEn": "Punjab Lok Lehar",
+      "authorPa": "پنجاب لوک لہر",
+      "authorGu": "ਪੰਜਾਬ ਲੋਕ ਲਹਿਰ",
+      "year": "PLL Edition",
+      "script": "Shahmukhi Punjabi",
+      "scriptPa": "شاہ مُکھی پنجابی",
+      "scriptGu": "ਸ਼ਾਹਮੁਖੀ ਪੰਜਾਬੀ",
+      "descEn": "Collection of traditional Punjabi dohlay (couplets).",
+      "descPa": "Collection of traditional Punjabi dohlay (couplets).",
+      "descGu": "Collection of traditional Punjabi dohlay (couplets).",
+      "url": "assets/books/dohlay.pdf",
+      "thumb": "",
+      "sizeKB": 1567
+    },
+    {
+      "id": "pll-book-baba-farid-ganj-shakkarr",
+      "category": "editions",
+      "titleEn": "Baba Farid Ganj-e-Shakar — Special Edition",
+      "titlePa": "بابا فرید گنج شکرؒ — خاص شمارہ",
+      "titleGu": "ਬਾਬਾ ਫ਼ਰੀਦ ਗੰਜ-ਏ-ਸ਼ਕਰ — ਵਿਸ਼ੇਸ਼ ਅੰਕ",
+      "authorEn": "Punjab Lok Lehar",
+      "authorPa": "پنجاب لوک لہر",
+      "authorGu": "ਪੰਜਾਬ ਲੋਕ ਲਹਿਰ",
+      "year": "PLL Edition",
+      "script": "Shahmukhi Punjabi",
+      "scriptPa": "شاہ مُکھی پنجابی",
+      "scriptGu": "ਸ਼ਾਹਮੁਖੀ ਪੰਜਾਬੀ",
+      "descEn": "Commemorative literary edition celebrating Baba Farid Ganj-e-Shakar and Sahiwal–Pakpattan Sufi heritage.",
+      "descPa": "Commemorative literary edition celebrating Baba Farid Ganj-e-Shakar and Sahiwal–Pakpattan Sufi heritage.",
+      "descGu": "Commemorative literary edition celebrating Baba Farid Ganj-e-Shakar and Sahiwal–Pakpattan Sufi heritage.",
+      "url": "assets/books/baba-farid-ganj-shakkarr.pdf",
+      "thumb": "assets/books/thumbs/babafarid.png",
+      "sizeKB": 285
+    }
+  ],
+  "articles": [
+    {
+      "id": "pll-art-21-feb-ty-punjabi-zabaan-by-zahid-husssain",
+      "category": "language",
+      "titleEn": "21 Feb TY Punjabi Zabaan",
+      "titlePa": "21 Feb TY Punjabi Zabaan",
+      "titleGu": "21 Feb TY Punjabi Zabaan",
+      "author": "Zahid Husssain",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Zahid Husssain — Punjab Lok Lehar (314 KB PDF).",
+      "url": "assets/articles/21-feb-ty-punjabi-zabaan-by-zahid-husssain.pdf",
+      "thumb": "assets/articles/thumbs/21-feb-ty-punjabi-zabaan-by-zahid-husssain.jpg",
+      "sizeKB": 314
+    },
+    {
+      "id": "pll-art-akhyaa-bakhyaa-by-qaswar-butt",
+      "category": "literature",
+      "titleEn": "Akhyaa Bakhyaa",
+      "titlePa": "Akhyaa Bakhyaa",
+      "titleGu": "Akhyaa Bakhyaa",
+      "author": "Qaswar butt",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Qaswar butt — Punjab Lok Lehar (201 KB PDF).",
+      "url": "assets/articles/akhyaa-bakhyaa-by-qaswar-butt.pdf",
+      "thumb": "assets/articles/thumbs/akhyaa-bakhyaa-by-qaswar-butt.jpg",
+      "sizeKB": 201
+    },
+    {
+      "id": "pll-art-asaan-naan-dy-khalao-ha-een-by-saqlain-shoaib-patoana",
+      "category": "literature",
+      "titleEn": "Asaan Naan Dy Khalao Ha'een",
+      "titlePa": "Asaan Naan Dy Khalao Ha'een",
+      "titleGu": "Asaan Naan Dy Khalao Ha'een",
+      "author": "Saqlain Shoaib Patoana",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Saqlain Shoaib Patoana — Punjab Lok Lehar (193 KB PDF).",
+      "url": "assets/articles/asaan-naan-dy-khalao-ha-een-by-saqlain-shoaib-patoana.pdf",
+      "thumb": "assets/articles/thumbs/asaan-naan-dy-khalao-ha-een-by-saqlain-shoaib-patoana.jpg",
+      "sizeKB": 193
+    },
+    {
+      "id": "pll-art-babafarid",
+      "category": "sufi",
+      "titleEn": "BabaFarid",
+      "titlePa": "BabaFarid",
+      "titleGu": "BabaFarid",
+      "author": "Punjab Lok Lehar",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Punjab Lok Lehar — Punjab Lok Lehar (285 KB PDF).",
+      "url": "assets/articles/babafarid.pdf",
+      "thumb": "assets/articles/thumbs/babafarid.jpg",
+      "sizeKB": 285
+    },
+    {
+      "id": "pll-art-boli-samaaj-ty-mazhaab-by-prof.-jalil-butt",
+      "category": "sufi",
+      "titleEn": "Boli Samaaj Ty Mazhaab",
+      "titlePa": "Boli Samaaj Ty Mazhaab",
+      "titleGu": "Boli Samaaj Ty Mazhaab",
+      "author": "Prof. Jalil Butt",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Prof. Jalil Butt — Punjab Lok Lehar (196 KB PDF).",
+      "url": "assets/articles/boli-samaaj-ty-mazhaab-by-prof.-jalil-butt.pdf",
+      "thumb": "assets/articles/thumbs/boli-samaaj-ty-mazhaab-by-prof.-jalil-butt.jpg",
+      "sizeKB": 196
+    },
+    {
+      "id": "pll-art-bulha...-hyati-da-azloon-khoji-by-doc.sugraa-sadaf",
+      "category": "sufi",
+      "titleEn": "Bulha... Hyati da azloon khoji",
+      "titlePa": "Bulha... Hyati da azloon khoji",
+      "titleGu": "Bulha... Hyati da azloon khoji",
+      "author": "Doc.Sugraa sadaf",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Doc.Sugraa sadaf — Punjab Lok Lehar (380 KB PDF).",
+      "url": "assets/articles/bulha...-hyati-da-azloon-khoji-by-doc.sugraa-sadaf.pdf",
+      "thumb": "assets/articles/thumbs/bulha...-hyati-da-azloon-khoji-by-doc.sugraa-sadaf.jpg",
+      "sizeKB": 380
+    },
+    {
+      "id": "pll-art-ghulam-rasool-azaad-horin-chlaana-kar-gy-by-waqas-butt",
+      "category": "history",
+      "titleEn": "Ghulam Rasool Azaad Horin chlaana kar gy",
+      "titlePa": "Ghulam Rasool Azaad Horin chlaana kar gy",
+      "titleGu": "Ghulam Rasool Azaad Horin chlaana kar gy",
+      "author": "WAQAS BUTT",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by WAQAS BUTT — Punjab Lok Lehar (163 KB PDF).",
+      "url": "assets/articles/ghulam-rasool-azaad-horin-chlaana-kar-gy-by-waqas-butt.pdf",
+      "thumb": "assets/articles/thumbs/ghulam-rasool-azaad-horin-chlaana-kar-gy-by-waqas-butt.jpg",
+      "sizeKB": 163
+    },
+    {
+      "id": "pll-art-haripaa-punajbi-di-jaman-bhoeen-by-m-ashraf",
+      "category": "history",
+      "titleEn": "Haripaa! Punajbi di Jaman Bhoeen",
+      "titlePa": "Haripaa! Punajbi di Jaman Bhoeen",
+      "titleGu": "Haripaa! Punajbi di Jaman Bhoeen",
+      "author": "M Ashraf",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by M Ashraf — Punjab Lok Lehar (258 KB PDF).",
+      "url": "assets/articles/haripaa-punajbi-di-jaman-bhoeen-by-m-ashraf.pdf",
+      "thumb": "assets/articles/thumbs/haripaa--punajbi-di-jaman-bhoeen-by-m-ashraf.jpg",
+      "sizeKB": 258
+    },
+    {
+      "id": "pll-art-hirak-jhoraa-by-punjab-lok-lehar",
+      "category": "literature",
+      "titleEn": "Hirak Jhoraa",
+      "titlePa": "Hirak Jhoraa",
+      "titleGu": "Hirak Jhoraa",
+      "author": "Punjab Lok Lehar",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Punjab Lok Lehar — Punjab Lok Lehar (118 KB PDF).",
+      "url": "assets/articles/hirak-jhoraa-by-punjab-lok-lehar.pdf",
+      "thumb": "assets/articles/thumbs/hirak-jhoraa-by-punjab-lok-lehar.jpg",
+      "sizeKB": 118
+    },
+    {
+      "id": "pll-art-kath-di-kathaa-by-aftikhar-ahmed-khalid",
+      "category": "literature",
+      "titleEn": "Kath Di Kathaa",
+      "titlePa": "Kath Di Kathaa",
+      "titleGu": "Kath Di Kathaa",
+      "author": "Aftikhar Ahmed Khalid",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Aftikhar Ahmed Khalid — Punjab Lok Lehar (288 KB PDF).",
+      "url": "assets/articles/kath-di-kathaa-by-aftikhar-ahmed-khalid.pdf",
+      "thumb": "assets/articles/thumbs/kath-di-kathaa-by-aftikhar-ahmed-khalid.jpg",
+      "sizeKB": 288
+    },
+    {
+      "id": "pll-art-kaya-aseen-khud-zimadar-nahin...by-haroon-adeem",
+      "category": "literature",
+      "titleEn": "Kaya Aseen Khud zimadar nahin...By Haroon Adeem",
+      "titlePa": "Kaya Aseen Khud zimadar nahin...By Haroon Adeem",
+      "titleGu": "Kaya Aseen Khud zimadar nahin...By Haroon Adeem",
+      "author": "Punjab Lok Lehar",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Punjab Lok Lehar — Punjab Lok Lehar (316 KB PDF).",
+      "url": "assets/articles/kaya-aseen-khud-zimadar-nahin...by-haroon-adeem.pdf",
+      "thumb": "assets/articles/thumbs/kaya-aseen-khud-zimadar-nahin...by-haroon-adeem.jpg",
+      "sizeKB": 316
+    },
+    {
+      "id": "pll-art-ki-punjabi-urdu-ty-hindi-ban-jay-gi-by-touqeer-chugtai",
+      "category": "literature",
+      "titleEn": "Ki Punjabi Urdu Ty Hindi Ban Jay Gi",
+      "titlePa": "Ki Punjabi Urdu Ty Hindi Ban Jay Gi",
+      "titleGu": "Ki Punjabi Urdu Ty Hindi Ban Jay Gi",
+      "author": "Touqeer Chugtai",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Touqeer Chugtai — Punjab Lok Lehar (449 KB PDF).",
+      "url": "assets/articles/ki-punjabi-urdu-ty-hindi-ban-jay-gi-by-touqeer-chugtai.pdf",
+      "thumb": "assets/articles/thumbs/ki-punjabi-urdu-ty-hindi-ban-jay-gi-by-touqeer-chugtai.jpg",
+      "sizeKB": 449
+    },
+    {
+      "id": "pll-art-lenday-punjab-dy-jati-ty-jamati-maslay-by-prof.ameer-hamza",
+      "category": "history",
+      "titleEn": "Lenday Punjab Dy jati ty jamati Maslay",
+      "titlePa": "Lenday Punjab Dy jati ty jamati Maslay",
+      "titleGu": "Lenday Punjab Dy jati ty jamati Maslay",
+      "author": "Prof.Ameer Hamza",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Prof.Ameer Hamza — Punjab Lok Lehar (433 KB PDF).",
+      "url": "assets/articles/lenday-punjab-dy-jati-ty-jamati-maslay-by-prof.ameer-hamza.pdf",
+      "thumb": "assets/articles/thumbs/lenday-punjab-dy-jati-ty-jamati-maslay-by-prof.ameer-hamza.jpg",
+      "sizeKB": 433
+    },
+    {
+      "id": "pll-art-lor-apni-....ty...-amal-v-apna-by-rao-shafeeq-ahmed",
+      "category": "literature",
+      "titleEn": "Lor Apni ....ty... Amal V Apna",
+      "titlePa": "Lor Apni ....ty... Amal V Apna",
+      "titleGu": "Lor Apni ....ty... Amal V Apna",
+      "author": "Rao Shafeeq Ahmed",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Rao Shafeeq Ahmed — Punjab Lok Lehar (292 KB PDF).",
+      "url": "assets/articles/lor-apni-....ty...-amal-v-apna-by-rao-shafeeq-ahmed.pdf",
+      "thumb": "assets/articles/thumbs/lor-apni-....ty...-amal-v-apna-by-rao-shafeeq-ahmed.jpg",
+      "sizeKB": 292
+    },
+    {
+      "id": "pll-art-maan-boli-di-lor-by-parveen-malik",
+      "category": "language",
+      "titleEn": "Maan Boli Di Lor",
+      "titlePa": "Maan Boli Di Lor",
+      "titleGu": "Maan Boli Di Lor",
+      "author": "Parveen Malik",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Parveen Malik — Punjab Lok Lehar (246 KB PDF).",
+      "url": "assets/articles/maan-boli-di-lor-by-parveen-malik.pdf",
+      "thumb": "assets/articles/thumbs/maan-boli-di-lor-by-parveen-malik.jpg",
+      "sizeKB": 246
+    },
+    {
+      "id": "pll-art-maan-boli-di-lor-by-shafqat-tanveer-mirza",
+      "category": "language",
+      "titleEn": "Maan Boli Di Lor",
+      "titlePa": "Maan Boli Di Lor",
+      "titleGu": "Maan Boli Di Lor",
+      "author": "Shafqat Tanveer Mirza",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Shafqat Tanveer Mirza — Punjab Lok Lehar (292 KB PDF).",
+      "url": "assets/articles/maan-boli-di-lor-by-shafqat-tanveer-mirza.pdf",
+      "thumb": "assets/articles/thumbs/maan-boli-di-lor-by-parveen-malik.jpg",
+      "sizeKB": 292
+    },
+    {
+      "id": "pll-art-maan-boli-dihaar-ki-kariay-ki-dhariay-by-ahsaan-bajwaa",
+      "category": "language",
+      "titleEn": "Maan Boli Dihaar Ki kariay ki Dhariay",
+      "titlePa": "Maan Boli Dihaar Ki kariay ki Dhariay",
+      "titleGu": "Maan Boli Dihaar Ki kariay ki Dhariay",
+      "author": "Ahsaan Bajwaa",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Ahsaan Bajwaa — Punjab Lok Lehar (270 KB PDF).",
+      "url": "assets/articles/maan-boli-dihaar-ki-kariay-ki-dhariay-by-ahsaan-bajwaa.pdf",
+      "thumb": "assets/articles/thumbs/maan-boli-dihaar-ki-kariay-ki-dhariay-by-ahsaan-bajwaa.jpg",
+      "sizeKB": 270
+    },
+    {
+      "id": "pll-art-maan-boli-dihar-da-pichokar-by-riaz-ahmed-shaad",
+      "category": "language",
+      "titleEn": "Maan Boli Dihar da Pichokar",
+      "titlePa": "Maan Boli Dihar da Pichokar",
+      "titleGu": "Maan Boli Dihar da Pichokar",
+      "author": "Riaz Ahmed Shaad",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Riaz Ahmed Shaad — Punjab Lok Lehar (405 KB PDF).",
+      "url": "assets/articles/maan-boli-dihar-da-pichokar-by-riaz-ahmed-shaad.pdf",
+      "thumb": "assets/articles/thumbs/maan-boli-dihar-da-pichokar-by-riaz-ahmed-shaad.jpg",
+      "sizeKB": 405
+    },
+    {
+      "id": "pll-art-maan-boli-diyaan-loraan-by-awais-abid",
+      "category": "language",
+      "titleEn": "Maan Boli Diyaan Loraan",
+      "titlePa": "Maan Boli Diyaan Loraan",
+      "titleGu": "Maan Boli Diyaan Loraan",
+      "author": "Awais Abid",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Awais Abid — Punjab Lok Lehar (273 KB PDF).",
+      "url": "assets/articles/maan-boli-diyaan-loraan-by-awais-abid.pdf",
+      "thumb": "assets/articles/thumbs/maan-boli-diyaan-loraan-by-awais-abid.jpg",
+      "sizeKB": 273
+    },
+    {
+      "id": "pll-art-maan-boli-janam-janam-di-lor-by-afzal-touseef",
+      "category": "language",
+      "titleEn": "Maan Boli Janam Janam Di Lor",
+      "titlePa": "Maan Boli Janam Janam Di Lor",
+      "titleGu": "Maan Boli Janam Janam Di Lor",
+      "author": "Afzal Touseef",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Afzal Touseef — Punjab Lok Lehar (344 KB PDF).",
+      "url": "assets/articles/maan-boli-janam-janam-di-lor-by-afzal-touseef.pdf",
+      "thumb": "assets/articles/thumbs/maan-boli-janam-janam-di-lor-by-afzal-touseef.jpg",
+      "sizeKB": 344
+    },
+    {
+      "id": "pll-art-maan-boli-punjabi-da-wadhaa-kiwain-by-afzal-fareed-lalykaa",
+      "category": "language",
+      "titleEn": "Maan Boli Punjabi da wadhaa Kiwain",
+      "titlePa": "Maan Boli Punjabi da wadhaa Kiwain",
+      "titleGu": "Maan Boli Punjabi da wadhaa Kiwain",
+      "author": "Afzal Fareed lalykaa",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Afzal Fareed lalykaa — Punjab Lok Lehar (393 KB PDF).",
+      "url": "assets/articles/maan-boli-punjabi-da-wadhaa-kiwain-by-afzal-fareed-lalykaa.pdf",
+      "thumb": "assets/articles/thumbs/maan-boli-punjabi-da-wadhaa-kiwain-by-afzal-fareed-lalykaa.jpg",
+      "sizeKB": 393
+    },
+    {
+      "id": "pll-art-maan-boli-raheen-parhai-by-zaheer-watto",
+      "category": "language",
+      "titleEn": "Maan Boli Raheen Parhai",
+      "titlePa": "Maan Boli Raheen Parhai",
+      "titleGu": "Maan Boli Raheen Parhai",
+      "author": "Zaheer Watto",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Zaheer Watto — Punjab Lok Lehar (197 KB PDF).",
+      "url": "assets/articles/maan-boli-raheen-parhai-by-zaheer-watto.pdf",
+      "thumb": "assets/articles/thumbs/maan-boli-raheen-parhai-by-zaheer-watto.jpg",
+      "sizeKB": 197
+    },
+    {
+      "id": "pll-art-maan-boli-ty-os-da-haq-by-faisal-jhaphaa",
+      "category": "language",
+      "titleEn": "Maan Boli Ty Os Da Haq",
+      "titlePa": "Maan Boli Ty Os Da Haq",
+      "titleGu": "Maan Boli Ty Os Da Haq",
+      "author": "Faisal Jhaphaa",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Faisal Jhaphaa — Punjab Lok Lehar (182 KB PDF).",
+      "url": "assets/articles/maan-boli-ty-os-da-haq-by-faisal-jhaphaa.pdf",
+      "thumb": "assets/articles/thumbs/maan-boli-ty-os-da-haq-by-faisal-jhaphaa.jpg",
+      "sizeKB": 182
+    },
+    {
+      "id": "pll-art-maan-boli-ty-punjabi-adbi-board-by-parveen-malik",
+      "category": "language",
+      "titleEn": "Maan Boli ty Punjabi Adbi Board",
+      "titlePa": "Maan Boli ty Punjabi Adbi Board",
+      "titleGu": "Maan Boli ty Punjabi Adbi Board",
+      "author": "Parveen Malik",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Parveen Malik — Punjab Lok Lehar (191 KB PDF).",
+      "url": "assets/articles/maan-boli-ty-punjabi-adbi-board-by-parveen-malik.pdf",
+      "thumb": "assets/articles/thumbs/maan-boli-ty-punjabi-adbi-board-by-parveen-malik.jpg",
+      "sizeKB": 191
+    },
+    {
+      "id": "pll-art-maan-boli.....-apay-apna-gehnaa-by-muhammad-iqbal",
+      "category": "language",
+      "titleEn": "Maan Boli..... Apay Apna Gehnaa",
+      "titlePa": "Maan Boli..... Apay Apna Gehnaa",
+      "titleGu": "Maan Boli..... Apay Apna Gehnaa",
+      "author": "Muhammad Iqbal",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Muhammad Iqbal — Punjab Lok Lehar (264 KB PDF).",
+      "url": "assets/articles/maan-boli.....-apay-apna-gehnaa-by-muhammad-iqbal.pdf",
+      "thumb": "assets/articles/thumbs/maan-boli.....-apay-apna-gehnaa-by-muhammad-iqbal.jpg",
+      "sizeKB": 264
+    },
+    {
+      "id": "pll-art-madri-boli-ty-alhami-boli-by-akhtar-khan",
+      "category": "language",
+      "titleEn": "Madri Boli Ty Alhami Boli",
+      "titlePa": "Madri Boli Ty Alhami Boli",
+      "titleGu": "Madri Boli Ty Alhami Boli",
+      "author": "Akhtar Khan",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Akhtar Khan — Punjab Lok Lehar (295 KB PDF).",
+      "url": "assets/articles/madri-boli-ty-alhami-boli-by-akhtar-khan.pdf",
+      "thumb": "assets/articles/thumbs/madri-boli-ty-alhami-boli-by-akhtar-khan.jpg",
+      "sizeKB": 295
+    },
+    {
+      "id": "pll-art-maqsood-saqib-aditor-punjam",
+      "category": "history",
+      "titleEn": "Maqsood Saqib Aditor punjam",
+      "titlePa": "Maqsood Saqib Aditor punjam",
+      "titleGu": "Maqsood Saqib Aditor punjam",
+      "author": "Punjab Lok Lehar",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Punjab Lok Lehar — Punjab Lok Lehar (110 KB PDF).",
+      "url": "assets/articles/maqsood-saqib-aditor-punjam.pdf",
+      "thumb": "assets/articles/thumbs/maqsood-saqib-aditor-punjam.jpg",
+      "sizeKB": 110
+    },
+    {
+      "id": "pll-art-maslaa-punjabi-da-such-da-ay-by-doc.-waqar-ali",
+      "category": "language",
+      "titleEn": "Maslaa Punjabi Da such da ay",
+      "titlePa": "Maslaa Punjabi Da such da ay",
+      "titleGu": "Maslaa Punjabi Da such da ay",
+      "author": "Doc. Waqar Ali",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Doc. Waqar Ali — Punjab Lok Lehar (269 KB PDF).",
+      "url": "assets/articles/maslaa-punjabi-da-such-da-ay-by-doc.-waqar-ali.pdf",
+      "thumb": "assets/articles/thumbs/maslaa-punjabi-da-such-da-ay-by-doc.-waqar-ali.jpg",
+      "sizeKB": 269
+    },
+    {
+      "id": "pll-art-primary-padhar-ty-maan-boli-by-asif-khan",
+      "category": "language",
+      "titleEn": "Primary Padhar Ty Maan Boli",
+      "titlePa": "Primary Padhar Ty Maan Boli",
+      "titleGu": "Primary Padhar Ty Maan Boli",
+      "author": "Asif Khan",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Asif Khan — Punjab Lok Lehar (288 KB PDF).",
+      "url": "assets/articles/primary-padhar-ty-maan-boli-by-asif-khan.pdf",
+      "thumb": "assets/articles/thumbs/primary-padhar-ty-maan-boli-by-asif-khan.jpg",
+      "sizeKB": 288
+    },
+    {
+      "id": "pll-art-punjab-lok-lehar-bartania-by-waqas-butt",
+      "category": "history",
+      "titleEn": "Punjab Lok Lehar Bartania",
+      "titlePa": "Punjab Lok Lehar Bartania",
+      "titleGu": "Punjab Lok Lehar Bartania",
+      "author": "Waqas Butt",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Waqas Butt — Punjab Lok Lehar (186 KB PDF).",
+      "url": "assets/articles/punjab-lok-lehar-bartania-by-waqas-butt.pdf",
+      "thumb": "assets/articles/thumbs/punjab-lok-lehar-bartania-by-waqas-butt.jpg",
+      "sizeKB": 186
+    },
+    {
+      "id": "pll-art-punjab-vich-maan-boli-da-masllaaa",
+      "category": "language",
+      "titleEn": "Punjab Vich Maan Boli Da Masllaaa",
+      "titlePa": "Punjab Vich Maan Boli Da Masllaaa",
+      "titleGu": "Punjab Vich Maan Boli Da Masllaaa",
+      "author": "Punjab Lok Lehar",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Punjab Lok Lehar — Punjab Lok Lehar (411 KB PDF).",
+      "url": "assets/articles/punjab-vich-maan-boli-da-masllaaa.pdf",
+      "thumb": "assets/articles/thumbs/punjab-vich-maan-boli-da-masllaaa.jpg",
+      "sizeKB": 411
+    },
+    {
+      "id": "pll-art-punjab-vich-primary-satah-ty-by-aftikhar-ahmed-salhari",
+      "category": "language",
+      "titleEn": "Punjab Vich Primary satah ty",
+      "titlePa": "Punjab Vich Primary satah ty",
+      "titleGu": "Punjab Vich Primary satah ty",
+      "author": "Aftikhar Ahmed Salhari",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Aftikhar Ahmed Salhari — Punjab Lok Lehar (468 KB PDF).",
+      "url": "assets/articles/punjab-vich-primary-satah-ty-by-aftikhar-ahmed-salhari.pdf",
+      "thumb": "assets/articles/thumbs/punjab-vich-primary-satah-ty-by-aftikhar-ahmed-salhari.jpg",
+      "sizeKB": 468
+    },
+    {
+      "id": "pll-art-punjabi-kyun-zaroori-ay-by-jameel-ahmed-paul",
+      "category": "language",
+      "titleEn": "Punjabi Kyun Zaroori ay",
+      "titlePa": "Punjabi Kyun Zaroori ay",
+      "titleGu": "Punjabi Kyun Zaroori ay",
+      "author": "Jameel Ahmed Paul",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Jameel Ahmed Paul — Punjab Lok Lehar (286 KB PDF).",
+      "url": "assets/articles/punjabi-kyun-zaroori-ay-by-jameel-ahmed-paul.pdf",
+      "thumb": "assets/articles/thumbs/punjabi-kyun-zaroori-ay-by-jameel-ahmed-paul.jpg",
+      "sizeKB": 286
+    },
+    {
+      "id": "pll-art-punjabi-nahin-chahidi-by-mushtaq-sofi",
+      "category": "language",
+      "titleEn": "Punjabi Nahin Chahidi",
+      "titlePa": "Punjabi Nahin Chahidi",
+      "titleGu": "Punjabi Nahin Chahidi",
+      "author": "Mushtaq Sofi",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Mushtaq Sofi — Punjab Lok Lehar (211 KB PDF).",
+      "url": "assets/articles/punjabi-nahin-chahidi-by-mushtaq-sofi.pdf",
+      "thumb": "assets/articles/thumbs/punjabi-nahin-chahidi-by-mushtaq-sofi.jpg",
+      "sizeKB": 211
+    },
+    {
+      "id": "pll-art-punjabi-zaban-by-yasir-abbas-malangi",
+      "category": "language",
+      "titleEn": "Punjabi Zaban",
+      "titlePa": "Punjabi Zaban",
+      "titleGu": "Punjabi Zaban",
+      "author": "Yasir Abbas Malangi",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Yasir Abbas Malangi — Punjab Lok Lehar (199 KB PDF).",
+      "url": "assets/articles/punjabi-zaban-by-yasir-abbas-malangi.pdf",
+      "thumb": "assets/articles/thumbs/punjabi-zaban-by-yasir-abbas-malangi.jpg",
+      "sizeKB": 199
+    },
+    {
+      "id": "pll-art-punjabi-zaban-da-wadhaa-ty-radio-by-masood-mallhi",
+      "category": "language",
+      "titleEn": "Punjabi zaban da wadhaa ty radio",
+      "titlePa": "Punjabi zaban da wadhaa ty radio",
+      "titleGu": "Punjabi zaban da wadhaa ty radio",
+      "author": "Masood Mallhi",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Masood Mallhi — Punjab Lok Lehar (297 KB PDF).",
+      "url": "assets/articles/punjabi-zaban-da-wadhaa-ty-radio-by-masood-mallhi.pdf",
+      "thumb": "assets/articles/thumbs/punjabi-zaban-da-wadhaa-ty-radio-by-masood-mallhi.jpg",
+      "sizeKB": 297
+    },
+    {
+      "id": "pll-art-punjabi-politics",
+      "category": "history",
+      "titleEn": "Punjabi&politics",
+      "titlePa": "Punjabi&politics",
+      "titleGu": "Punjabi&politics",
+      "author": "Punjab Lok Lehar",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Punjab Lok Lehar — Punjab Lok Lehar (163 KB PDF).",
+      "url": "assets/articles/punjabi-politics.pdf",
+      "thumb": "",
+      "sizeKB": 163
+    },
+    {
+      "id": "pll-art-saddaa-by-by-qaswar-buttpdf",
+      "category": "literature",
+      "titleEn": "SADDAA",
+      "titlePa": "SADDAA",
+      "titleGu": "SADDAA",
+      "author": "by Qaswar Butt",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by by Qaswar Butt — Punjab Lok Lehar (157 KB PDF).",
+      "url": "assets/articles/saddaa-by-by-qaswar-buttpdf.pdf",
+      "thumb": "assets/articles/thumbs/saddaa-by-by-qaswar-buttpdf.jpg",
+      "sizeKB": 157
+    },
+    {
+      "id": "pll-art-wegveen-waseeb-di-siyasat-by-saeed-bhutta",
+      "category": "history",
+      "titleEn": "Wegveen Waseeb Di Siyasat",
+      "titlePa": "Wegveen Waseeb Di Siyasat",
+      "titleGu": "Wegveen Waseeb Di Siyasat",
+      "author": "Saeed Bhutta",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Article by Saeed Bhutta — Punjab Lok Lehar (249 KB PDF).",
+      "url": "assets/articles/wegveen-waseeb-di-siyasat-by-saeed-bhutta.pdf",
+      "thumb": "assets/articles/thumbs/wegveen-waseeb-di-siyasat-by-saeed-bhutta.jpg",
+      "sizeKB": 249
+    }
+  ],
+  "poetry": [
+    {
+      "id": "pll-poe-aj-sanu-laray-muklaya-by-khwaja-ghulam-fareed",
+      "category": "poetry",
+      "titleEn": "Aj sanu laray muklaya",
+      "author": "khwaja ghulam fareed",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by khwaja ghulam fareed — Punjab Lok Lehar (109 KB PDF).",
+      "url": "assets/poetry/aj-sanu-laray-muklaya-by-khwaja-ghulam-fareed.pdf",
+      "thumb": "assets/poetry/thumbs/aj-sanu-laray-muklaya-by-khwaja-ghulam-fareed.jpg",
+      "sizeKB": 109
+    },
+    {
+      "id": "pll-poe-asaan-putar-panj-daywaan-dy-by-sayad-tahir-sherazi-jhang",
+      "category": "poetry",
+      "titleEn": "Asaan Putar Panj Daywaan Dy",
+      "author": "Sayad Tahir Sherazi Jhang",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Sayad Tahir Sherazi Jhang — Punjab Lok Lehar (89 KB PDF).",
+      "url": "assets/poetry/asaan-putar-panj-daywaan-dy-by-sayad-tahir-sherazi-jhang.pdf",
+      "thumb": "assets/poetry/thumbs/asaan-putar-panj-daywaan-dy-by-sayad-tahir-sherazi-jhang.jpg",
+      "sizeKB": 89
+    },
+    {
+      "id": "pll-poe-asal-punjabi-by-talib-jtaoi",
+      "category": "poetry",
+      "titleEn": "Asal Punjabi",
+      "author": "Talib Jtaoi",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Talib Jtaoi — Punjab Lok Lehar (135 KB PDF).",
+      "url": "assets/poetry/asal-punjabi-by-talib-jtaoi.pdf",
+      "thumb": "assets/poetry/thumbs/asal-punjabi-by-talib-jtaoi.jpg",
+      "sizeKB": 135
+    },
+    {
+      "id": "pll-poe-maan-boli-by-eonulhassan-ghazi",
+      "category": "poetry",
+      "titleEn": "Maan Boli",
+      "author": "Eonulhassan Ghazi",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Eonulhassan Ghazi — Punjab Lok Lehar (84 KB PDF).",
+      "url": "assets/poetry/maan-boli-by-eonulhassan-ghazi.pdf",
+      "thumb": "assets/poetry/thumbs/maan-boli-by-eonulhassan-ghazi.jpg",
+      "sizeKB": 84
+    },
+    {
+      "id": "pll-poe-maan-boli-da-gawan-by-aezad-aziz",
+      "category": "poetry",
+      "titleEn": "Maan Boli Da Gawan",
+      "author": "Aezad Aziz",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Aezad Aziz — Punjab Lok Lehar (58 KB PDF).",
+      "url": "assets/poetry/maan-boli-da-gawan-by-aezad-aziz.pdf",
+      "thumb": "assets/poetry/thumbs/maan-boli-da-gawan-by-aezad-aziz.jpg",
+      "sizeKB": 58
+    },
+    {
+      "id": "pll-poe-manqbat-by-hazrat-sultan-baho",
+      "category": "poetry",
+      "titleEn": "Manqbat",
+      "author": "Hazrat Sultan Baho",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Hazrat Sultan Baho — Punjab Lok Lehar (72 KB PDF).",
+      "url": "assets/poetry/manqbat-by-hazrat-sultan-baho.pdf",
+      "thumb": "assets/poetry/thumbs/manqbat--by-hazrat-sultan-baho.jpg",
+      "sizeKB": 72
+    },
+    {
+      "id": "pll-poe-maqbat-by-wris-shah",
+      "category": "poetry",
+      "titleEn": "Maqbat",
+      "author": "Wris Shah",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Wris Shah — Punjab Lok Lehar (70 KB PDF).",
+      "url": "assets/poetry/maqbat-by-wris-shah.pdf",
+      "thumb": "assets/poetry/thumbs/maqbat-by-wris-shah.jpg",
+      "sizeKB": 70
+    },
+    {
+      "id": "pll-poe-naat-by-hazrat-mian-muhammad-baksh",
+      "category": "poetry",
+      "titleEn": "Naat",
+      "author": "Hazrat Mian Muhammad Baksh",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Hazrat Mian Muhammad Baksh — Punjab Lok Lehar (89 KB PDF).",
+      "url": "assets/poetry/naat-by-hazrat-mian-muhammad-baksh.pdf",
+      "thumb": "assets/poetry/thumbs/naat-by-hazrat-mian-muhammad-baksh.jpg",
+      "sizeKB": 89
+    },
+    {
+      "id": "pll-poe-nazam-by-abid-ameeq",
+      "category": "poetry",
+      "titleEn": "Nazam",
+      "author": "Abid Ameeq",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Abid Ameeq — Punjab Lok Lehar (72 KB PDF).",
+      "url": "assets/poetry/nazam-by-abid-ameeq.pdf",
+      "thumb": "",
+      "sizeKB": 72
+    },
+    {
+      "id": "pll-poe-nazam-by-baba-khushi-muhamaad",
+      "category": "poetry",
+      "titleEn": "Nazam",
+      "author": "BABA Khushi Muhamaad",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by BABA Khushi Muhamaad — Punjab Lok Lehar (137 KB PDF).",
+      "url": "assets/poetry/nazam-by-baba-khushi-muhamaad.pdf",
+      "thumb": "assets/poetry/thumbs/nazam-by-baba-khushi-muhamaad.jpg",
+      "sizeKB": 137
+    },
+    {
+      "id": "pll-poe-nazam-by-baba-najmi",
+      "category": "poetry",
+      "titleEn": "Nazam",
+      "author": "Baba Najmi",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Baba Najmi — Punjab Lok Lehar (82 KB PDF).",
+      "url": "assets/poetry/nazam-by-baba-najmi.pdf",
+      "thumb": "assets/poetry/thumbs/nazam-by-baba-najmi.jpg",
+      "sizeKB": 82
+    },
+    {
+      "id": "pll-poe-nazam-by-zahoor-hussain-zahoor",
+      "category": "poetry",
+      "titleEn": "Nazam",
+      "author": "Zahoor Hussain Zahoor",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Zahoor Hussain Zahoor — Punjab Lok Lehar (169 KB PDF).",
+      "url": "assets/poetry/nazam-by-zahoor-hussain-zahoor.pdf",
+      "thumb": "",
+      "sizeKB": 169
+    },
+    {
+      "id": "pll-poe-nazam-meno-kayaan-ny-akhyaa-by-ustad-daman",
+      "category": "poetry",
+      "titleEn": "Nazam Meno Kayaan Ny Akhyaa",
+      "author": "Ustad Daman",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Ustad Daman — Punjab Lok Lehar (67 KB PDF).",
+      "url": "assets/poetry/nazam-meno-kayaan-ny-akhyaa-by-ustad-daman.pdf",
+      "thumb": "assets/poetry/thumbs/nazam-meno-kayaan-ny-akhyaa-by-ustad-daman.jpg",
+      "sizeKB": 67
+    },
+    {
+      "id": "pll-poe-nazam-by-abid-ameeq-2nd",
+      "category": "poetry",
+      "titleEn": "Nazam",
+      "author": "ABID Ameeq 2nd",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by ABID Ameeq 2nd — Punjab Lok Lehar (50 KB PDF).",
+      "url": "assets/poetry/nazam-by-abid-ameeq-2nd.pdf",
+      "thumb": "assets/poetry/thumbs/nazam-by-abid-ameeq-2nd.jpg",
+      "sizeKB": 50
+    },
+    {
+      "id": "pll-poe-nazam-by-afzal-sahir",
+      "category": "poetry",
+      "titleEn": "Nazam",
+      "author": "Afzal Sahir",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Afzal Sahir — Punjab Lok Lehar (101 KB PDF).",
+      "url": "assets/poetry/nazam-by-afzal-sahir.pdf",
+      "thumb": "assets/poetry/thumbs/nazam-by-afzal-sahir.jpg",
+      "sizeKB": 101
+    },
+    {
+      "id": "pll-poe-nazam-by-ali-arshad-meer",
+      "category": "poetry",
+      "titleEn": "Nazam",
+      "author": "Ali Arshad Meer",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Ali Arshad Meer — Punjab Lok Lehar (123 KB PDF).",
+      "url": "assets/poetry/nazam-by-ali-arshad-meer.pdf",
+      "thumb": "",
+      "sizeKB": 123
+    },
+    {
+      "id": "pll-poe-punjabi-mehman-sufyaan-ty-sadhoowaan-agy-harraa-by-baba-ghulam",
+      "category": "poetry",
+      "titleEn": "Punjabi Mehman Sufyaan Ty sadhoowaan Agy harraa",
+      "author": "Baba Ghulam",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Baba Ghulam — Punjab Lok Lehar (242 KB PDF).",
+      "url": "assets/poetry/punjabi-mehman-sufyaan-ty-sadhoowaan-agy-harraa-by-baba-ghulam.pdf",
+      "thumb": "assets/poetry/thumbs/punjabi-mehman-sufyaan-ty-sadhoowaan-agy-harraa-by-baba-ghulam.jpg",
+      "sizeKB": 242
+    },
+    {
+      "id": "pll-poe-qaseeda-hazrat-ali-r.a-by-sayad-afzal-hussain-gillani",
+      "category": "poetry",
+      "titleEn": "Qaseeda Hazrat Ali (R.A)",
+      "author": "Sayad Afzal Hussain Gillani",
+      "script": "Shahmukhi Punjabi",
+      "excerptEn": "Kalam / Poetry by Sayad Afzal Hussain Gillani — Punjab Lok Lehar (103 KB PDF).",
+      "url": "assets/poetry/qaseeda-hazrat-ali-r.a-by-sayad-afzal-hussain-gillani.pdf",
+      "thumb": "assets/poetry/thumbs/qaseeda-hazrat-ali--r.a--by-sayad-afzal-hussain-gillani.jpg",
+      "sizeKB": 103
+    }
+  ],
+  "events": {
+    "homepage": [
+      "assets/events/homepage/1.jpg",
+      "assets/events/homepage/2.jpg",
+      "assets/events/homepage/3.jpg",
+      "assets/events/homepage/4.jpg",
+      "assets/events/homepage/5.jpg",
+      "assets/events/homepage/6.jpg",
+      "assets/events/homepage/7.jpg",
+      "assets/events/homepage/8.jpg",
+      "assets/events/homepage/9.jpg"
+    ],
+    "maan-boli-dehar-2012": [
+      "assets/events/maan-boli-dehar-2012/1.jpg",
+      "assets/events/maan-boli-dehar-2012/2.jpg",
+      "assets/events/maan-boli-dehar-2012/3.jpg",
+      "assets/events/maan-boli-dehar-2012/4.jpg",
+      "assets/events/maan-boli-dehar-2012/big_1.jpg",
+      "assets/events/maan-boli-dehar-2012/big_2.jpg",
+      "assets/events/maan-boli-dehar-2012/big_3.jpg",
+      "assets/events/maan-boli-dehar-2012/big_4.jpg"
+    ],
+    "punjabi_mela": [
+      "assets/events/punjabi_mela/1.jpg",
+      "assets/events/punjabi_mela/10.jpg",
+      "assets/events/punjabi_mela/2.jpg",
+      "assets/events/punjabi_mela/3.jpg",
+      "assets/events/punjabi_mela/4.jpg",
+      "assets/events/punjabi_mela/5.jpg",
+      "assets/events/punjabi_mela/6.jpg",
+      "assets/events/punjabi_mela/7.jpg",
+      "assets/events/punjabi_mela/8.jpg",
+      "assets/events/punjabi_mela/9.jpg",
+      "assets/events/punjabi_mela/big1.jpg",
+      "assets/events/punjabi_mela/big10.jpg",
+      "assets/events/punjabi_mela/big2.jpg",
+      "assets/events/punjabi_mela/big3.jpg",
+      "assets/events/punjabi_mela/big4.jpg",
+      "assets/events/punjabi_mela/big5.jpg",
+      "assets/events/punjabi_mela/big6.jpg",
+      "assets/events/punjabi_mela/big7.jpg",
+      "assets/events/punjabi_mela/big8.jpg",
+      "assets/events/punjabi_mela/big9.jpg"
+    ],
+    "sufiyana-sham": [
+      "assets/events/sufiyana-sham/1.jpg",
+      "assets/events/sufiyana-sham/2.jpg",
+      "assets/events/sufiyana-sham/3.jpg",
+      "assets/events/sufiyana-sham/4.jpg",
+      "assets/events/sufiyana-sham/big_1.jpg",
+      "assets/events/sufiyana-sham/big_2.jpg",
+      "assets/events/sufiyana-sham/big_3.jpg",
+      "assets/events/sufiyana-sham/big_4.jpg"
+    ]
+  },
+  "press": [
+    {
+      "id": "press-1",
+      "label": "Press Clipping #1",
+      "thumb": "assets/press/1-small.jpg",
+      "full": "assets/press/1.jpg"
+    },
+    {
+      "id": "press-10",
+      "label": "Press Clipping #10",
+      "thumb": "assets/press/10-small.jpg",
+      "full": "assets/press/10.jpg"
+    },
+    {
+      "id": "press-11",
+      "label": "Press Clipping #11",
+      "thumb": "assets/press/11-small.jpg",
+      "full": "assets/press/11.jpg"
+    },
+    {
+      "id": "press-12",
+      "label": "Press Clipping #12",
+      "thumb": "assets/press/12-small.jpg",
+      "full": "assets/press/12.jpg"
+    },
+    {
+      "id": "press-13",
+      "label": "Press Clipping #13",
+      "thumb": "assets/press/13-small.jpg",
+      "full": "assets/press/13.jpg"
+    },
+    {
+      "id": "press-14",
+      "label": "Press Clipping #14",
+      "thumb": "assets/press/14-small.jpg",
+      "full": "assets/press/14.jpg"
+    },
+    {
+      "id": "press-15",
+      "label": "Press Clipping #15",
+      "thumb": "assets/press/15-small.jpg",
+      "full": "assets/press/15.jpg"
+    },
+    {
+      "id": "press-16",
+      "label": "Press Clipping #16",
+      "thumb": "assets/press/16-small.jpg",
+      "full": "assets/press/16.jpg"
+    },
+    {
+      "id": "press-17",
+      "label": "Press Clipping #17",
+      "thumb": "assets/press/17-small.jpg",
+      "full": "assets/press/17.jpg"
+    },
+    {
+      "id": "press-18",
+      "label": "Press Clipping #18",
+      "thumb": "assets/press/18-small.jpg",
+      "full": "assets/press/18.jpg"
+    },
+    {
+      "id": "press-19",
+      "label": "Press Clipping #19",
+      "thumb": "assets/press/19-small.jpg",
+      "full": "assets/press/19.jpg"
+    },
+    {
+      "id": "press-2",
+      "label": "Press Clipping #2",
+      "thumb": "assets/press/2-small.jpg",
+      "full": "assets/press/2.jpg"
+    },
+    {
+      "id": "press-20",
+      "label": "Press Clipping #20",
+      "thumb": "assets/press/20-small.jpg",
+      "full": "assets/press/20.jpg"
+    },
+    {
+      "id": "press-21",
+      "label": "Press Clipping #21",
+      "thumb": "assets/press/21-small.jpg",
+      "full": "assets/press/21.jpg"
+    },
+    {
+      "id": "press-22",
+      "label": "Press Clipping #22",
+      "thumb": "assets/press/22-small.jpg",
+      "full": "assets/press/22.jpg"
+    },
+    {
+      "id": "press-23",
+      "label": "Press Clipping #23",
+      "thumb": "assets/press/23-small.jpg",
+      "full": "assets/press/23.jpg"
+    },
+    {
+      "id": "press-24",
+      "label": "Press Clipping #24",
+      "thumb": "assets/press/24-small.jpg",
+      "full": "assets/press/24.jpg"
+    },
+    {
+      "id": "press-25",
+      "label": "Press Clipping #25",
+      "thumb": "assets/press/25-small.jpg",
+      "full": "assets/press/25.jpg"
+    },
+    {
+      "id": "press-26",
+      "label": "Press Clipping #26",
+      "thumb": "assets/press/26-small.jpg",
+      "full": "assets/press/26.jpg"
+    },
+    {
+      "id": "press-27",
+      "label": "Press Clipping #27",
+      "thumb": "assets/press/27-small.jpg",
+      "full": "assets/press/27.jpg"
+    },
+    {
+      "id": "press-28",
+      "label": "Press Clipping #28",
+      "thumb": "assets/press/28-small.jpg",
+      "full": "assets/press/28.jpg"
+    },
+    {
+      "id": "press-29",
+      "label": "Press Clipping #29",
+      "thumb": "assets/press/29-small.jpg",
+      "full": "assets/press/29.jpg"
+    },
+    {
+      "id": "press-3",
+      "label": "Press Clipping #3",
+      "thumb": "assets/press/3-small.jpg",
+      "full": "assets/press/3.jpg"
+    },
+    {
+      "id": "press-30",
+      "label": "Press Clipping #30",
+      "thumb": "assets/press/30-small.jpg",
+      "full": "assets/press/30.jpg"
+    },
+    {
+      "id": "press-31",
+      "label": "Press Clipping #31",
+      "thumb": "assets/press/31-small.jpg",
+      "full": "assets/press/31.jpg"
+    },
+    {
+      "id": "press-32",
+      "label": "Press Clipping #32",
+      "thumb": "assets/press/32-small.jpg",
+      "full": "assets/press/32.jpg"
+    },
+    {
+      "id": "press-33",
+      "label": "Press Clipping #33",
+      "thumb": "assets/press/33-small.jpg",
+      "full": "assets/press/33.jpg"
+    },
+    {
+      "id": "press-34",
+      "label": "Press Clipping #34",
+      "thumb": "assets/press/34-small.jpg",
+      "full": "assets/press/34.jpg"
+    },
+    {
+      "id": "press-35",
+      "label": "Press Clipping #35",
+      "thumb": "assets/press/35.jpg",
+      "full": "assets/press/35.jpg"
+    },
+    {
+      "id": "press-36",
+      "label": "Press Clipping #36",
+      "thumb": "assets/press/36-small.jpg",
+      "full": "assets/press/36.jpg"
+    },
+    {
+      "id": "press-37",
+      "label": "Press Clipping #37",
+      "thumb": "assets/press/37-small.jpg",
+      "full": "assets/press/37.jpg"
+    },
+    {
+      "id": "press-38",
+      "label": "Press Clipping #38",
+      "thumb": "assets/press/38-small.jpg",
+      "full": "assets/press/38.jpg"
+    },
+    {
+      "id": "press-39",
+      "label": "Press Clipping #39",
+      "thumb": "assets/press/39-small.jpg",
+      "full": "assets/press/39.jpg"
+    },
+    {
+      "id": "press-4",
+      "label": "Press Clipping #4",
+      "thumb": "assets/press/4-small.jpg",
+      "full": "assets/press/4.jpg"
+    },
+    {
+      "id": "press-40-1",
+      "label": "Press Clipping #40.1",
+      "thumb": "assets/press/40.1-small.jpg",
+      "full": "assets/press/40.1.jpg"
+    },
+    {
+      "id": "press-40",
+      "label": "Press Clipping #40",
+      "thumb": "assets/press/40-small.jpg",
+      "full": "assets/press/40.jpg"
+    },
+    {
+      "id": "press-41",
+      "label": "Press Clipping #41",
+      "thumb": "assets/press/41-small.jpg",
+      "full": "assets/press/41.jpg"
+    },
+    {
+      "id": "press-42",
+      "label": "Press Clipping #42",
+      "thumb": "assets/press/42-small.jpg",
+      "full": "assets/press/42.jpg"
+    },
+    {
+      "id": "press-43",
+      "label": "Press Clipping #43",
+      "thumb": "assets/press/43-small.jpg",
+      "full": "assets/press/43.jpg"
+    },
+    {
+      "id": "press-44",
+      "label": "Press Clipping #44",
+      "thumb": "assets/press/44-small.jpg",
+      "full": "assets/press/44.jpg"
+    },
+    {
+      "id": "press-45",
+      "label": "Press Clipping #45",
+      "thumb": "assets/press/45-small.jpg",
+      "full": "assets/press/45.jpg"
+    },
+    {
+      "id": "press-46",
+      "label": "Press Clipping #46",
+      "thumb": "assets/press/46-small.jpg",
+      "full": "assets/press/46.jpg"
+    },
+    {
+      "id": "press-47",
+      "label": "Press Clipping #47",
+      "thumb": "assets/press/47-small.jpg",
+      "full": "assets/press/47.jpg"
+    },
+    {
+      "id": "press-48-1",
+      "label": "Press Clipping #48.1",
+      "thumb": "assets/press/48.1-small.jpg",
+      "full": "assets/press/48.1.jpg"
+    },
+    {
+      "id": "press-48",
+      "label": "Press Clipping #48",
+      "thumb": "assets/press/48-small.jpg",
+      "full": "assets/press/48.jpg"
+    },
+    {
+      "id": "press-49-1",
+      "label": "Press Clipping #49.1",
+      "thumb": "assets/press/49.1-small.jpg",
+      "full": "assets/press/49.1.jpg"
+    },
+    {
+      "id": "press-49",
+      "label": "Press Clipping #49",
+      "thumb": "assets/press/49-small.jpg",
+      "full": "assets/press/49.jpg"
+    },
+    {
+      "id": "press-5",
+      "label": "Press Clipping #5",
+      "thumb": "assets/press/5-small.jpg",
+      "full": "assets/press/5.jpg"
+    },
+    {
+      "id": "press-50",
+      "label": "Press Clipping #50",
+      "thumb": "assets/press/50-small.jpg",
+      "full": "assets/press/50.jpg"
+    },
+    {
+      "id": "press-51",
+      "label": "Press Clipping #51",
+      "thumb": "assets/press/51-small.jpg",
+      "full": "assets/press/51.jpg"
+    },
+    {
+      "id": "press-52",
+      "label": "Press Clipping #52",
+      "thumb": "assets/press/52-small.jpg",
+      "full": "assets/press/52.jpg"
+    },
+    {
+      "id": "press-53",
+      "label": "Press Clipping #53",
+      "thumb": "assets/press/53-small.jpg",
+      "full": "assets/press/53.jpg"
+    },
+    {
+      "id": "press-54",
+      "label": "Press Clipping #54",
+      "thumb": "assets/press/54-small.jpg",
+      "full": "assets/press/54.jpg"
+    },
+    {
+      "id": "press-55",
+      "label": "Press Clipping #55",
+      "thumb": "assets/press/55-small.jpg",
+      "full": "assets/press/55.jpg"
+    },
+    {
+      "id": "press-56",
+      "label": "Press Clipping #56",
+      "thumb": "assets/press/56-small.jpg",
+      "full": "assets/press/56.jpg"
+    },
+    {
+      "id": "press-57",
+      "label": "Press Clipping #57",
+      "thumb": "assets/press/57-small.jpg",
+      "full": "assets/press/57.jpg"
+    },
+    {
+      "id": "press-58",
+      "label": "Press Clipping #58",
+      "thumb": "assets/press/58-small.jpg",
+      "full": "assets/press/58.jpg"
+    },
+    {
+      "id": "press-59",
+      "label": "Press Clipping #59",
+      "thumb": "assets/press/59-small.jpg",
+      "full": "assets/press/59.jpg"
+    },
+    {
+      "id": "press-6",
+      "label": "Press Clipping #6",
+      "thumb": "assets/press/6-small.jpg",
+      "full": "assets/press/6.jpg"
+    },
+    {
+      "id": "press-60",
+      "label": "Press Clipping #60",
+      "thumb": "assets/press/60-small.jpg",
+      "full": "assets/press/60.jpg"
+    },
+    {
+      "id": "press-61",
+      "label": "Press Clipping #61",
+      "thumb": "assets/press/61-small.jpg",
+      "full": "assets/press/61.jpg"
+    },
+    {
+      "id": "press-62",
+      "label": "Press Clipping #62",
+      "thumb": "assets/press/62-small.jpg",
+      "full": "assets/press/62.jpg"
+    },
+    {
+      "id": "press-63",
+      "label": "Press Clipping #63",
+      "thumb": "assets/press/63-small.jpg",
+      "full": "assets/press/63.jpg"
+    },
+    {
+      "id": "press-64",
+      "label": "Press Clipping #64",
+      "thumb": "assets/press/64-small.jpg",
+      "full": "assets/press/64.jpg"
+    },
+    {
+      "id": "press-65",
+      "label": "Press Clipping #65",
+      "thumb": "assets/press/65-small.jpg",
+      "full": "assets/press/65.jpg"
+    },
+    {
+      "id": "press-66",
+      "label": "Press Clipping #66",
+      "thumb": "assets/press/66-small.jpg",
+      "full": "assets/press/66.jpg"
+    },
+    {
+      "id": "press-7-1",
+      "label": "Press Clipping #7.1",
+      "thumb": "assets/press/7.1-small.jpg",
+      "full": "assets/press/7.1.jpg"
+    },
+    {
+      "id": "press-7",
+      "label": "Press Clipping #7",
+      "thumb": "assets/press/7-small.jpg",
+      "full": "assets/press/7.jpg"
+    },
+    {
+      "id": "press-8",
+      "label": "Press Clipping #8",
+      "thumb": "assets/press/8-small.jpg",
+      "full": "assets/press/8.jpg"
+    },
+    {
+      "id": "press-9",
+      "label": "Press Clipping #9",
+      "thumb": "assets/press/9-small.jpg",
+      "full": "assets/press/9.jpg"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | Punjab Lok Lehar — Sahiwal, Pakistan (Est. 2004)</title>
+  <meta name="theme-color" content="#ff7c04">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background-color: #ff7c04;
+      color: #111;
+      font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: #fff;
+      border: 2px solid #000;
+      box-shadow: 6px 6px 0 #9b4900;
+      overflow: hidden;
+      text-align: center;
+    }
+    .head {
+      background: #9b4900;
+      color: #fff;
+      padding: 20px;
+      border-bottom: 2px solid #000;
+    }
+    .monogram {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 10px;
+      background: #fff;
+      border: 2px solid #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+    }
+    .monogram img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    h1 { margin: 0 0 4px; font-size: 22px; color: #fff; }
+    .sub { margin: 0; font-size: 12.5px; color: #ffe3c4; font-weight: 600; }
+    .body { padding: 24px 22px; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 12px 16px;
+      background: #9b4900;
+      color: #fff;
+      border: 1px solid #000;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+    .btn:hover { background: #7a3900; }
+    .btn-alt { background: #fff; color: #111; }
+    .btn-alt:hover { background: #fff3e3; }
+    .note { margin: 14px 0 0; font-size: 12px; color: #444; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="head">
+      <div class="monogram">
+        <img src="assets/brand/logo2.png" alt="Punjab Lok Lehar Monogram" onerror="this.style.display='none';this.parentElement.textContent='PLL';">
+      </div>
+      <h1>Punjab Lok Lehar</h1>
+      <p class="sub">Sahiwal, Pakistan (Est. 2004) &middot; Admin Portal</p>
+    </div>
+    <div class="body">
+      <a class="btn" href="index.html#admin">Open Admin Login &amp; CMS &rarr;</a>
+      <a class="btn btn-alt" href="index.html">&larr; Return to Public Website</a>
+      <p class="note">Protected by SHA-256 client-side verification (no plaintext password stored in HTML). Includes role definitions for Super Admin, Site Manager, Chief Editor, Content Editor, Media Manager, Translator/Proofreader, Contributor, and Reviewer.</p>
+    </div>
+  </main>
+</body>
+</html>
