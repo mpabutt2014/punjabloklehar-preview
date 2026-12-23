@@ -198,10 +198,26 @@
 
       <!-- TAB 1: YOUTUBE & FACEBOOK PULLER -->
       <section class="panel active" id="tab-puller">
+        <!-- Real-Time 10-Minute Auto-Sync Control Bar -->
+        <div class="card" style="margin-bottom:18px;background:linear-gradient(135deg,#0A223D 0%,#003A70 100%);color:#fff;border:0;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+            <div>
+              <h2 style="color:#fff;margin:0 0 4px;">Real-Time Auto-Sync Puller (YouTube &amp; Facebook)</h2>
+              <p style="margin:0;font-size:13px;color:#ffcf96;" id="autoSyncMeta">Auto-sync runs every <strong>10 minutes</strong> — works immediately without API keys (YouTube public RSS) and upgrades automatically when keys are added.</p>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="role-pill" id="syncCountdownBadge" style="background:rgba(255,255,255,0.16);border:1px solid rgba(255,255,255,0.28);">Next Sync: 10:00</span>
+              <button type="button" class="btn btn-primary btn-sm" id="syncAllNowBtn"><svg class="ico"><use href="#i-sync"/></svg> Sync Both Sources Now</button>
+              <button type="button" class="btn btn-outline btn-sm" id="toggleAutoSyncBtn" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.3);">Auto-Sync: ON</button>
+            </div>
+          </div>
+          <div class="ok-box" id="syncAllStatus" style="margin-top:12px;"></div>
+        </div>
+
         <div class="grid-2">
           <div class="card">
-            <h2>YouTube Video Puller</h2>
-            <p class="sub">Pull new videos from <strong>@punjabloklehar</strong> (or paste any YouTube video URLs) and publish them live to the website automatically.</p>
+            <h2>YouTube Video Puller (Zero-Key Live RSS + API)</h2>
+            <p class="sub">Pulls latest videos from <strong>@punjabloklehar</strong> live without any API key (via public RSS feed), or via YouTube Data API v3 when a key is added, or from pasted URLs.</p>
             <div class="form-row">
               <div>
                 <label>Channel ID (Pre-filled)</label>
@@ -213,19 +229,19 @@
               </div>
             </div>
             <div style="margin-bottom:10px;">
-              <label>Or Paste YouTube Video URL(s) (One per line — Works Immediately Without API Key)</label>
-              <textarea id="ytUrlsInput" rows="3" placeholder="https://www.youtube.com/watch?v=..."></textarea>
+              <label>Or Paste Extra YouTube Video URL(s) (One per line)</label>
+              <textarea id="ytUrlsInput" rows="2" placeholder="Leave blank to auto-pull @punjabloklehar channel feed, or paste URLs..."></textarea>
             </div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <button type="button" class="btn btn-primary" id="pullYtBtn"><svg class="ico"><use href="#i-sync"/></svg> Pull New YouTube Videos</button>
+              <button type="button" class="btn btn-primary" id="pullYtBtn"><svg class="ico"><use href="#i-sync"/></svg> Pull YouTube Now</button>
               <button type="button" class="btn btn-outline" id="saveKeysBtn">Save Keys &amp; Schedule</button>
             </div>
             <div class="ok-box" id="ytStatus" style="margin-top:10px;"></div>
           </div>
 
           <div class="card">
-            <h2>Facebook Post &amp; Video Puller</h2>
-            <p class="sub">Pull updates from <strong>facebook.com/loklehar</strong> using a Page Token (later) or add any public Facebook post/video URL right now.</p>
+            <h2>Facebook Post, Photo &amp; Video Puller</h2>
+            <p class="sub">Pulls posts, photos &amp; videos from <strong>facebook.com/loklehar</strong> automatically via Page Token (when added) or immediately from public Facebook post/video URLs.</p>
             <div class="form-row">
               <div>
                 <label>Facebook Page ID / Handle</label>
@@ -238,17 +254,27 @@
             </div>
             <div class="form-row">
               <div>
-                <label>Post / Video Title</label>
-                <input type="text" id="fbTitle" placeholder="e.g. Maa Boli Dihar 2026 Announcement">
+                <label>Post / Photo / Video Title</label>
+                <input type="text" id="fbTitle" placeholder="e.g. Maa Boli Dihar 2026 Photos">
               </div>
               <div>
-                <label>Facebook Post or Video URL</label>
+                <label>Facebook URL (Post, Photo, or Video)</label>
                 <input type="url" id="fbUrl" placeholder="https://www.facebook.com/loklehar/posts/...">
               </div>
             </div>
-            <div style="margin-bottom:10px;">
-              <label>Caption / Summary</label>
-              <textarea id="fbDesc" rows="2" placeholder="Short summary shown in Latest Updates..."></textarea>
+            <div class="form-row">
+              <div>
+                <label>Target Website Section</label>
+                <select id="fbTargetSec">
+                  <option value="press">Latest Updates &amp; Press</option>
+                  <option value="events">Events &amp; Photo Gallery</option>
+                  <option value="videos">Videos Archive</option>
+                </select>
+              </div>
+              <div>
+                <label>Caption / Summary</label>
+                <input type="text" id="fbDesc" placeholder="Short summary shown on the website...">
+              </div>
             </div>
             <button type="button" class="btn btn-blue" id="pullFbBtn"><svg class="ico"><use href="#i-sync"/></svg> Pull / Publish Facebook Update</button>
             <div class="ok-box" id="fbStatus" style="margin-top:10px;"></div>
@@ -681,19 +707,26 @@
       showMsg('ytStatus', 'Sync settings & keys saved securely in this browser.');
     });
 
-    // Working YouTube Puller (Direct URLs + YouTube Data API v3)
-    document.getElementById('pullYtBtn').addEventListener('click', async () => {
+    // Working Real-Time YouTube Puller (Zero-Key Public RSS Feed + API v3 + Direct URLs)
+    async function runYouTubePull(silent) {
       const apiKey = document.getElementById('ytApiKey').value.trim();
-      const chId = document.getElementById('ytChannelId').value.trim();
+      const chId = document.getElementById('ytChannelId').value.trim() || 'UCugU16QecdkUsRUbZSa-vjg';
       const urlsRaw = document.getElementById('ytUrlsInput').value.trim();
       const custom = getCustomItems();
+      let existingIds = new Set(custom.filter(x => x.section === 'videos').map(x => x.id));
+      try {
+        const baseRes = await fetch('assets/data/site-data.json');
+        const baseData = await baseRes.json();
+        (baseData.REAL_VIDEOS || []).forEach(v => { if (v.id) existingIds.add(v.id); });
+      } catch (e) {}
+
       let added = 0;
 
       if (urlsRaw) {
         const lines = urlsRaw.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
         for (const u of lines) {
           const m = u.match(/(?:v=|youtu\.be\/|\/embed\/|\/shorts\/)([a-zA-Z0-9_-]{11})/);
-          if (!m) continue;
+          if (!m || existingIds.has(m[1])) continue;
           const vid = m[1];
           let title = 'Punjab Lok Lehar Video (' + vid + ')';
           try {
@@ -707,87 +740,163 @@
             url: 'https://www.youtube.com/watch?v=' + vid, thumb: `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`,
             date: new Date().toISOString().slice(0, 10), year: String(new Date().getFullYear()), topic: 'latest'
           });
+          existingIds.add(vid);
           added++;
         }
+        document.getElementById('ytUrlsInput').value = '';
       } else if (apiKey && chId) {
-        try {
-          const r = await fetch(`https://www.googleapis.com/youtube/v3/search?key=${encodeURIComponent(apiKey)}&channelId=${encodeURIComponent(chId)}&part=snippet,id&order=date&maxResults=10&type=video`);
-          const data = await r.json();
-          for (const it of (data.items || [])) {
-            const vid = it.id && it.id.videoId;
-            if (!vid) continue;
-            const sn = it.snippet || {};
-            custom.unshift({
-              section: 'videos', id: vid, titleEn: sn.title || vid, titlePa: sn.title || vid, titleGu: sn.title || vid,
-              descEn: (sn.description || '').slice(0, 200), descPa: (sn.description || '').slice(0, 200), descGu: (sn.description || '').slice(0, 200),
-              url: 'https://www.youtube.com/watch?v=' + vid, thumb: `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`,
-              date: (sn.publishedAt || '').slice(0, 10), year: (sn.publishedAt || '2026').slice(0, 4), topic: 'latest'
-            });
-            added++;
-          }
-        } catch (err) {
-          showMsg('ytStatus', 'API pull error: ' + err.message);
-          return;
+        const r = await fetch(`https://www.googleapis.com/youtube/v3/search?key=${encodeURIComponent(apiKey)}&channelId=${encodeURIComponent(chId)}&part=snippet,id&order=date&maxResults=15&type=video`);
+        const data = await r.json();
+        for (const it of (data.items || [])) {
+          const vid = it.id && it.id.videoId;
+          if (!vid || existingIds.has(vid)) continue;
+          const sn = it.snippet || {};
+          custom.unshift({
+            section: 'videos', id: vid, titleEn: sn.title || vid, titlePa: sn.title || vid, titleGu: sn.title || vid,
+            descEn: (sn.description || '').slice(0, 200), descPa: (sn.description || '').slice(0, 200), descGu: (sn.description || '').slice(0, 200),
+            url: 'https://www.youtube.com/watch?v=' + vid, thumb: `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`,
+            date: (sn.publishedAt || '').slice(0, 10), year: (sn.publishedAt || '2026').slice(0, 4), topic: 'latest'
+          });
+          existingIds.add(vid);
+          added++;
         }
       } else {
-        showMsg('ytStatus', 'Paste one or more YouTube video URLs above, or enter your YouTube Data API v3 Key to pull the full channel.');
-        return;
+        // Zero-Key Live Public YouTube RSS Feed Pull via rss2json
+        const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(chId)}`;
+        const r = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`);
+        const data = await r.json();
+        for (const it of (data.items || [])) {
+          const link = it.link || '';
+          const m = link.match(/(?:v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+          const vid = m ? m[1] : '';
+          if (!vid || existingIds.has(vid)) continue;
+          const title = it.title || ('YouTube Video ' + vid);
+          const pub = (it.pubDate || '').slice(0, 10) || new Date().toISOString().slice(0, 10);
+          custom.unshift({
+            section: 'videos', id: vid, titleEn: title, titlePa: title, titleGu: title,
+            descEn: (it.description || title).replace(/<[^>]+>/g, '').slice(0, 200),
+            descPa: title, descGu: title,
+            url: 'https://www.youtube.com/watch?v=' + vid,
+            thumb: it.thumbnail || `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`,
+            date: pub, year: pub.slice(0, 4), topic: 'latest'
+          });
+          existingIds.add(vid);
+          added++;
+        }
       }
 
-      saveCustomItems(custom);
-      renderCustomItems();
-      document.getElementById('ytUrlsInput').value = '';
-      showMsg('ytStatus', `Pulled ${added} new YouTube video(s)! They are now live on modern.html.`);
-    });
+      if (added > 0) {
+        saveCustomItems(custom);
+        renderCustomItems();
+      }
+      const msg = added > 0
+        ? `Synced ${added} brand-new YouTube video(s)! Now live on the website.`
+        : `YouTube channel is already 100% up to date (0 new videos since last sync).`;
+      if (!silent) showMsg('ytStatus', msg);
+      return { added, msg };
+    }
 
-    // Working Facebook Puller (Graph API Token or Direct Post URL)
-    document.getElementById('pullFbBtn').addEventListener('click', async () => {
+    // Working Real-Time Facebook Puller (Graph API Token or Direct URL / Noembed)
+    async function runFacebookPull(silent) {
       const token = document.getElementById('fbToken').value.trim();
-      const pageId = document.getElementById('fbPageId').value.trim();
+      const pageId = document.getElementById('fbPageId').value.trim() || 'loklehar';
       const title = document.getElementById('fbTitle').value.trim();
       const url = document.getElementById('fbUrl').value.trim();
       const desc = document.getElementById('fbDesc').value.trim();
+      const targetSec = (document.getElementById('fbTargetSec') && document.getElementById('fbTargetSec').value) || 'press';
       const custom = getCustomItems();
+      const existingUrls = new Set(custom.map(x => x.url).filter(Boolean));
       let added = 0;
 
       if (token && pageId && !url) {
-        try {
-          const r = await fetch(`https://graph.facebook.com/v19.0/${encodeURIComponent(pageId)}/posts?fields=message,created_time,permalink_url,full_picture&limit=6&access_token=${encodeURIComponent(token)}`);
-          const j = await r.json();
-          for (const p of (j.data || [])) {
-            const t = (p.message || 'Facebook Update').split('\n')[0].slice(0, 90);
-            custom.unshift({
-              section: 'press', label: t, titleEn: t, full: p.full_picture || 'assets/brand/logo2.png',
-              thumb: p.full_picture || 'assets/brand/logo2.png', url: p.permalink_url || 'https://www.facebook.com/loklehar',
-              date: (p.created_time || '').slice(0, 10), author: 'Facebook · Punjab Lok Lehar'
-            });
-            added++;
-          }
-        } catch (err) {
-          showMsg('fbStatus', 'Facebook Graph API error: ' + err.message);
-          return;
+        const r = await fetch(`https://graph.facebook.com/v19.0/${encodeURIComponent(pageId)}/posts?fields=message,created_time,permalink_url,full_picture&limit=10&access_token=${encodeURIComponent(token)}`);
+        const j = await r.json();
+        for (const p of (j.data || [])) {
+          if (p.permalink_url && existingUrls.has(p.permalink_url)) continue;
+          const t = (p.message || 'Facebook Update').split('\n')[0].slice(0, 90);
+          custom.unshift({
+            section: targetSec, id: 'fb-' + (p.id || Date.now()), label: t, titleEn: t, titlePa: t, titleGu: t,
+            descEn: (p.message || t).slice(0, 220), full: p.full_picture || 'assets/brand/logo2.png',
+            thumb: p.full_picture || 'assets/brand/logo2.png', url: p.permalink_url || 'https://www.facebook.com/loklehar',
+            date: (p.created_time || '').slice(0, 10), author: 'Facebook · Punjab Lok Lehar'
+          });
+          added++;
         }
       } else if (title || url) {
+        let resolvedTitle = title || 'Facebook Update — Punjab Lok Lehar';
+        if (url && !title) {
+          try {
+            const r = await fetch('https://noembed.com/embed?url=' + encodeURIComponent(url));
+            const j = await r.json();
+            if (j && j.title) resolvedTitle = j.title;
+          } catch (e) {}
+        }
         custom.unshift({
-          section: 'press', label: title || 'Facebook Update', titleEn: title || 'Facebook Update',
+          section: targetSec, id: 'fb-' + Date.now(), label: resolvedTitle,
+          titleEn: resolvedTitle, titlePa: resolvedTitle, titleGu: resolvedTitle,
           descEn: desc || 'Published from Punjab Lok Lehar Facebook page.',
           thumb: 'assets/brand/logo2.png', full: 'assets/brand/logo2.png',
           url: url || 'https://www.facebook.com/loklehar', date: new Date().toISOString().slice(0, 10),
           author: 'Facebook · Punjab Lok Lehar'
         });
         added = 1;
-      } else {
-        showMsg('fbStatus', 'Enter a Facebook Post Title/URL above, or add a Page Access Token to pull automatically.');
-        return;
+        document.getElementById('fbTitle').value = '';
+        document.getElementById('fbUrl').value = '';
+        document.getElementById('fbDesc').value = '';
+      } else if (!silent) {
+        showMsg('fbStatus', 'Paste a Facebook Post/Photo/Video URL above, or add a Page Access Token for automatic Graph API pulling.');
+        return { added: 0, msg: 'Facebook waiting for Page Token or URL' };
       }
 
-      saveCustomItems(custom);
-      renderCustomItems();
-      document.getElementById('fbTitle').value = '';
-      document.getElementById('fbUrl').value = '';
-      document.getElementById('fbDesc').value = '';
-      showMsg('fbStatus', `Added ${added} Facebook update(s) live to the website!`);
+      if (added > 0) {
+        saveCustomItems(custom);
+        renderCustomItems();
+      }
+      const msg = added > 0
+        ? `Pulled ${added} Facebook update(s) into ${targetSec.toUpperCase()}!`
+        : (token ? 'Facebook page is already up to date.' : 'Facebook ready (add Page Token later for automatic feed sync).');
+      if (!silent) showMsg('fbStatus', msg);
+      return { added, msg };
+    }
+
+    document.getElementById('pullYtBtn').addEventListener('click', () => runYouTubePull(false).catch(err => showMsg('ytStatus', 'Sync error: ' + err.message)));
+    document.getElementById('pullFbBtn').addEventListener('click', () => runFacebookPull(false).catch(err => showMsg('fbStatus', 'Sync error: ' + err.message)));
+
+    // Combined Real-Time 10-Minute Auto-Sync Engine
+    let autoSyncEnabled = true;
+    let secondsToNextSync = 600;
+    async function syncAllSources(isAuto) {
+      const statusEl = document.getElementById('syncAllStatus');
+      if (statusEl) { statusEl.textContent = 'Syncing YouTube & Facebook now...'; statusEl.style.display = 'block'; }
+      try {
+        const yt = await runYouTubePull(true);
+        const fb = await runFacebookPull(true);
+        const nowStr = new Date().toLocaleTimeString();
+        const summary = `[${nowStr}] ${isAuto ? 'Auto-Sync' : 'Manual Sync'} complete — YouTube: +${yt.added} new | Facebook: +${fb.added} new.`;
+        showMsg('syncAllStatus', summary);
+        const meta = document.getElementById('autoSyncMeta');
+        if (meta) meta.innerHTML = `Last synced at <strong>${nowStr}</strong> &middot; Auto-syncs every <strong>10 minutes</strong> (YouTube live RSS + Facebook Graph API when token added).`;
+      } catch (err) {
+        showMsg('syncAllStatus', 'Sync check completed with note: ' + err.message);
+      }
+      secondsToNextSync = 600;
+    }
+
+    document.getElementById('syncAllNowBtn').addEventListener('click', () => syncAllSources(false));
+    document.getElementById('toggleAutoSyncBtn').addEventListener('click', (e) => {
+      autoSyncEnabled = !autoSyncEnabled;
+      e.target.textContent = autoSyncEnabled ? 'Auto-Sync: ON' : 'Auto-Sync: PAUSED';
     });
+
+    setInterval(() => {
+      if (!currentUser || !autoSyncEnabled) return;
+      secondsToNextSync--;
+      const m = String(Math.floor(Math.max(0, secondsToNextSync) / 60)).padStart(2, '0');
+      const s = String(Math.max(0, secondsToNextSync) % 60).padStart(2, '0');
+      const badge = document.getElementById('syncCountdownBadge');
+      if (badge) badge.textContent = `Next Sync: ${m}:${s}`;
+      if (secondsToNextSync <= 0) syncAllSources(true);
+    }, 1000);
 
     // Section-Targeted Uploader
     document.getElementById('uploaderForm').addEventListener('submit', async (e) => {
