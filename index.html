@@ -2954,6 +2954,28 @@ body { min-height: 100dvh; touch-action: manipulation; -webkit-tap-highlight-col
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
 
+
+/* Single-Frame Full-Bleed Book Thumbnails */
+.book-cover-3d {
+  padding: 0 !important;
+  height: 225px !important;
+  overflow: hidden !important;
+  background: #f5efe6 !important;
+  display: block !important;
+  position: relative !important;
+}
+.book-cover-3d img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: top center !important;
+  display: block !important;
+  transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+.pll-item-card:hover .book-cover-3d img {
+  transform: scale(1.06) !important;
+}
+
 </style>
 </head>
 <body id="top">
@@ -4268,11 +4290,7 @@ add_action('rest_api_init', function () {
               <span>${esc(b.category)}</span>
               <span>${esc(b.year || '')}</span>
             </div>
-            <div class="book-cover-3d">
-              <div class="book-cover-inner">
-                ${b.thumb ? `<img src="${b.thumb}" alt="${esc(title)}">` : `<div style="font-size:11px;font-weight:700;margin:auto;">${esc(title)}</div>`}
-              </div>
-            </div>
+            <div class="book-cover-3d" data-open-book-cover="${esc(b.id)}">${b.thumb ? `<img src="${b.thumb}" alt="${esc(title)}">` : `<div style="font-size:11px;font-weight:700;margin:auto;">${esc(title)}</div>`}</div>
             <div class="pll-item-body">
               <h3 class="${state.lang==='pa'?'pa-text':(state.lang==='gu'?'gu-text':'')}">${esc(title)}</h3>
               <div class="pll-item-meta">${esc(author)} &middot; ${esc(scriptLbl)}</div>
