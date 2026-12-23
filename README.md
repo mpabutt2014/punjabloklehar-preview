@@ -1,35 +1,26 @@
 # Punjab Lok Lehar — Sahiwal, Pakistan (Est. 2004)
 
-GitHub Pages–ready organization review build for **Punjab Lok Lehar** (`punjabloklehar.org`).
+GitHub Pages–ready dual-preview package for **Punjab Lok Lehar** (`punjabloklehar.org`), powered 100% by your organization's local PDF library for instant, reliable reading.
 
-## Key Features & Protections Included
+## Two Live Previews Included (Switchable with One Click)
 
-- **Protected View-Only Reader** — Books, articles, poetry, and documents open inside an inline reader with **Book Viewer / Text & Details** toggle, `A-` / `A+` zoom, **Fullscreen**, a 9-tile dynamic watermark, top-right click shield, sandboxed `<iframe>` (no popups, `no-referrer`), and no direct download button. Visitors can request copies via the **Request Copy / Request Download from Admin** queue.
-- **View-Only Deterrents** — Blocks right-click context menu, drag-save, `Ctrl/Cmd+S`, `Ctrl/Cmd+P`, `Ctrl/Cmd+U`, copying inside the reader, and printing via `@media print` notice (while keeping Admin input fields editable).
-- **Security & Privacy Suite** — Includes `Content-Security-Policy` meta tag, `strict-origin-when-cross-origin` `Referrer-Policy`, `robots` meta tag, **Cookie & Privacy Consent Popup** (**Accept All**, **Essential Only**, **Manage Preferences**), persistent **Cookie Settings** footer link, consent-gated YouTube/Facebook/Book Viewer embeds, and updated Privacy Policy.
-- **5-Tab Admin Portal (`admin.html` → `index.html#admin`)** — Full editing for Site Text & Branding, YouTube & Facebook Auto-Puller (with `facade`/`embed`/`hosted` display modes + JSON export), Upload Manager (Books/Articles/Poetry + JSON export), Team Roles & Download Request Queue, and Security/Privacy Audit + WordPress Sync blueprint.
-- **Zero Secrets in HTML** — No plaintext passwords or live API keys are stored in the repository.
-- **Tri-Script & Brand Identity** — English (LTR), Shahmukhi Punjabi (RTL), and Gurmukhi Punjabi switching with the orange-led identity (`#F17215` / `#D95F0E` / `#9b4900`, Royal Blue `#003A70` secondary, white reading surfaces).
+1. **Classic Heritage Preview (`index.html`)** — Preserves the original heritage layout, updated to exclusively serve your **4 Books**, **39 Articles**, and **18 Poetry PDFs** with the instant PDF.js reader (`533 KB`).
+2. **Modern Editorial Preview (`modern.html`)** — Brand-new modern layout in the same Punjab Lok Lehar color palette (Orange `#F17215` / `#D95F0E` / `#9B4900`, Royal Blue `#003A70`, Warm Parchment `#FFFDF8`) with branded splash loading animation, glassmorphic sticky header, animated dropdown menus, 3D book hover cards, live counters, and lightbox galleries.
+3. **Admin Portal (`admin.html`)** — Dedicated Admin entry linking into `index.html#admin`.
 
-## What's Inside
+## 100% Local Authentic Library (Zero Slow External Book/Article Links)
 
-- **`index.html`** — Standalone protected website preview (`8.7 MB`, well within GitHub's `100 MB` file limit).
-- **`admin.html`** — Dedicated Admin entry page linking into `index.html#admin`.
-- **`wp-protected-reader-and-sync-spec.md`** — WordPress production blueprint for signed expiring WebP page-streaming, Nginx security headers, and WP-Cron YouTube/Meta sync.
-- **`assets/`** & **`manifest.json`** — Supporting media assets and manifest.
-- **`.nojekyll`** — Ensures GitHub Pages serves static files directly without Jekyll processing.
+- **4 Books** (`assets/books/`): *Gawachi Kath*, *Kal Buliandi*, *Dohlay — Folk & Sufi Couplets*, *Baba Farid Ganj-e-Shakar — Special Edition* (all with cover thumbnails).
+- **39 Articles** (`assets/articles/`): Filtered by *Language & Maa Boli*, *Literature*, and *History & Culture*.
+- **18 Poetry PDFs** (`assets/poetry/`): Original Punjabi poetry archive.
+- **Media:** 65 YouTube videos, 45 Event photos, and 70 Press Clippings.
 
-## GitHub Pages vs. WordPress Production Note
+## Open Knowledge Reader (Open Reading + Save Protection)
 
-GitHub Pages serves static files only, so browser-level protections (`<meta>` CSP, `Referrer-Policy`, consent-gated embeds, and client-side view-only controls) are active immediately on GitHub Pages. Full network-level HTTP response headers and server-side WebP page-streaming (preventing raw PDF downloads) activate when deployed on WordPress using **`wp-protected-reader-and-sync-spec.md`**.
-
-## Organization Review Checklist
-
-1. Confirm header, footer, and monogram display **Punjab Lok Lehar — Sahiwal, Pakistan (Est. 2004)**.
-2. Test language switching across English, Shahmukhi Punjabi (RTL), and Gurmukhi Punjabi.
-3. Accept/manage the **Cookie Consent** popup and verify the footer **Cookie Settings** link reopens preferences.
-4. Open a book/article in the **Protected View-Only Reader** and confirm watermarking, zoom, and the **Request Copy** queue.
-5. Check the 5 tabs inside **`admin.html`** (`index.html#admin`).
+- **Locally bundled PDF.js** (`assets/vendor/pdfjs/`) renders pages onto crisp `<canvas>` elements with instant Page 1–2 load and smooth lazy scrolling.
+- **Open Reading Controls:** Page jump (`Prev / Next`, `Page X / Y`), Zoom (`-` / `+`), **Light / Sepia / Dark** reading themes, and **Fullscreen**.
+- **Save Protection Only:** No direct PDF download button in the toolbar and canvas right-click saving is deterred, while reading is 100% open.
+- **Request Copy Flow:** Visitors click **Request Copy** to log a request in the Admin queue with one-click **Send via Email** (`qaswar@punjabloklehar.org`) and **Send via WhatsApp** handoff buttons.
 
 ## How to Push to GitHub & Enable Live Preview
 
@@ -37,10 +28,10 @@ GitHub Pages serves static files only, so browser-level protections (`<meta>` CS
 cd "/Users/techlab/Desktop/Punjab Lok Lehar Website/punjabloklehar-final-github"
 git status
 git add -A
-git commit -m "Apply view-only protections, cookie consent, CSP, and 5-tab admin CMS for org review"
+git commit -m "Switch both previews to 100% local PDF library with instant PDF.js reader"
 # If no remote is set yet:
 git remote add origin https://github.com/<your-username>/<your-repo>.git
 git push -u origin main
 ```
 
-In GitHub, open **Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` / `/ (root)` → Save**. Your live preview URL will be available in 1–2 minutes.
+In GitHub, open **Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` / `/ (root)` → Save**.

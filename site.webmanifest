@@ -1,0 +1,21 @@
+{
+  "name": "Punjab Lok Lehar — Sahiwal, Pakistan (Est. 2004)",
+  "short_name": "Punjab Lok Lehar",
+  "description": "Open Punjabi digital library of books, research articles, Sufi poetry, cultural videos, event photography, and press archives from Sahiwal, Pakistan.",
+  "start_url": "./modern.html",
+  "display": "standalone",
+  "background_color": "#FFFDF8",
+  "theme_color": "#D95F0E",
+  "icons": [
+    {
+      "src": "assets/brand/logo2.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/brand/logo2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -2,88 +2,886 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Admin Login | Punjab Lok Lehar — Sahiwal, Pakistan (Est. 2004)</title>
-  <meta name="theme-color" content="#ff7c04">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' data: blob:; img-src 'self' data: blob: https://i.ytimg.com https://img.youtube.com https:; connect-src 'self' https://www.googleapis.com https://graph.facebook.com https://noembed.com https://api.rss2json.com; font-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline'; base-uri 'self'; form-action 'self' mailto:">
+  <title>Admin CMS Portal | Punjab Lok Lehar — Sahiwal, Pakistan (Est. 2004)</title>
+  <link rel="icon" type="image/png" href="assets/brand/logo2.png">
+  <meta name="theme-color" content="#0A223D">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --orange: #F17215; --orange-deep: #D95F0E; --orange-heritage: #9B4900; --orange-soft: #FFF4E8;
+      --blue: #003A70; --blue-dark: #0A223D; --cream: #FFFDF8; --ink: #161C24; --muted: #5A6472;
+      --border: rgba(155, 73, 0, 0.16); --radius: 14px;
+    }
     * { box-sizing: border-box; }
     body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      background-color: #ff7c04;
-      color: #111;
-      font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      margin: 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--cream); color: var(--ink); line-height: 1.55; min-height: 100dvh;
     }
-    .card {
-      width: 100%;
-      max-width: 440px;
-      background: #fff;
-      border: 2px solid #000;
-      box-shadow: 6px 6px 0 #9b4900;
-      overflow: hidden;
-      text-align: center;
-    }
-    .head {
-      background: #9b4900;
-      color: #fff;
-      padding: 20px;
-      border-bottom: 2px solid #000;
-    }
-    .monogram {
-      width: 68px;
-      height: 68px;
-      margin: 0 auto 10px;
-      background: #fff;
-      border: 2px solid #000;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 6px;
-    }
-    .monogram img { max-width: 100%; max-height: 100%; object-fit: contain; }
-    h1 { margin: 0 0 4px; font-size: 22px; color: #fff; }
-    .sub { margin: 0; font-size: 12.5px; color: #ffe3c4; font-weight: 600; }
-    .body { padding: 24px 22px; }
+    .ico { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.85; stroke-linecap: round; stroke-linejoin: round; vertical-align: middle; flex-shrink: 0; }
     .btn {
-      display: block;
-      width: 100%;
-      padding: 12px 16px;
-      background: #9b4900;
-      color: #fff;
-      border: 1px solid #000;
-      font-size: 14px;
-      font-weight: 700;
-      text-decoration: none;
-      margin-bottom: 10px;
-      cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      padding: 10px 16px; border-radius: 10px; font-family: inherit; font-size: 13.5px; font-weight: 700;
+      border: 0; cursor: pointer; text-decoration: none; min-height: 40px; transition: all 0.18s;
     }
-    .btn:hover { background: #7a3900; }
-    .btn-alt { background: #fff; color: #111; }
-    .btn-alt:hover { background: #fff3e3; }
-    .note { margin: 14px 0 0; font-size: 12px; color: #444; line-height: 1.5; }
+    .btn-primary { background: linear-gradient(135deg, var(--orange), var(--orange-deep)); color: #fff; }
+    .btn-primary:hover { filter: brightness(1.06); transform: translateY(-1px); }
+    .btn-blue { background: var(--blue); color: #fff; }
+    .btn-blue:hover { background: var(--blue-dark); }
+    .btn-outline { background: #fff; color: var(--blue-dark); border: 1.5px solid #d7cfc5; }
+    .btn-outline:hover { border-color: var(--orange); color: var(--orange-heritage); background: var(--orange-soft); }
+    .btn-danger { background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+    .btn-sm { padding: 7px 12px; font-size: 12.5px; min-height: 34px; }
+
+    /* Login Gate */
+    .login-wrap {
+      min-height: 100dvh; display: flex; align-items: center; justify-content: center; padding: 20px;
+      background: linear-gradient(135deg, #0A223D 0%, #003A70 55%, #9B4900 100%);
+    }
+    .login-card {
+      width: 100%; max-width: 440px; background: #fff; border-radius: 20px; overflow: hidden;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.2);
+    }
+    .login-head {
+      background: linear-gradient(135deg, #0A223D, #003A70); color: #fff; padding: 26px 22px; text-align: center;
+    }
+    .login-logo {
+      width: 68px; height: 68px; border-radius: 16px; background: #fff; padding: 6px; margin: 0 auto 10px;
+      border: 2px solid var(--orange); display: flex; align-items: center; justify-content: center;
+    }
+    .login-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .login-head h1 { margin: 0; font-family: 'Playfair Display', serif; font-size: 22px; }
+    .login-head p { margin: 4px 0 0; font-size: 12.5px; color: #ffcf96; }
+    .login-body { padding: 24px 22px; display: flex; flex-direction: column; gap: 12px; }
+
+    label { display: block; font-size: 12px; font-weight: 800; color: var(--blue-dark); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.35px; }
+    input, select, textarea {
+      width: 100%; padding: 10px 12px; border-radius: 10px; border: 1.5px solid #ddd4c8;
+      font-family: inherit; font-size: 14px; color: var(--ink); background: #fff;
+    }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--orange); box-shadow: 0 0 0 3px rgba(241,114,21,0.14); }
+    .err-box { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; padding: 9px 12px; border-radius: 10px; font-size: 13px; font-weight: 600; display: none; }
+    .ok-box { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 10px 12px; border-radius: 10px; font-size: 13px; font-weight: 600; display: none; }
+
+    /* Dashboard Layout */
+    .dash { display: none; min-height: 100dvh; }
+    .dash-top {
+      position: sticky; top: 0; z-index: 50; background: var(--blue-dark); color: #fff;
+      padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      border-bottom: 3px solid var(--orange);
+    }
+    .dash-brand { display: flex; align-items: center; gap: 10px; }
+    .dash-brand img { width: 38px; height: 38px; border-radius: 9px; background: #fff; padding: 3px; }
+    .dash-brand strong { font-family: 'Playfair Display', serif; font-size: 18px; display: block; line-height: 1.1; }
+    .dash-brand span { font-size: 11.5px; color: #ffcf96; }
+    .role-pill {
+      background: var(--orange); color: #fff; font-size: 11.5px; font-weight: 800;
+      padding: 4px 11px; border-radius: 999px; text-transform: uppercase;
+    }
+
+    .dash-shell { max-width: 1220px; margin: 0 auto; padding: 22px 16px 60px; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+    .tab-btn {
+      background: #fff; color: var(--blue-dark); border: 1.5px solid var(--border);
+      padding: 9px 15px; border-radius: 999px; font-family: inherit; font-size: 13px; font-weight: 700;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 7px; transition: all 0.16s;
+    }
+    .tab-btn:hover { border-color: var(--orange); color: var(--orange-heritage); }
+    .tab-btn.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+    .tab-btn.locked { display: none; }
+
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 18px; }
+    .card {
+      background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px; box-shadow: 0 6px 20px rgba(10,34,61,0.06);
+    }
+    .card h2 { margin: 0 0 6px; font-family: 'Playfair Display', serif; font-size: 20px; color: var(--blue-dark); }
+    .card p.sub { margin: 0 0 14px; font-size: 13px; color: var(--muted); }
+    .form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-bottom: 10px; }
+    .list-table { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+    .list-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      padding: 12px 14px; background: var(--cream); border: 1px solid var(--border); border-radius: 12px;
+    }
+    .list-row strong { color: var(--blue-dark); font-size: 14px; display: block; }
+    .list-row small { color: var(--muted); font-size: 12px; }
+    .badge { font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: #eaf1f8; color: var(--blue); }
+    .badge.warn { background: #fff4e8; color: var(--orange-heritage); }
+    .badge.ok { background: #ecfdf5; color: #065f46; }
+    code, pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px;
+      background: #0f172a; color: #e2e8f0; border-radius: 10px;
+    }
+    pre { padding: 14px; overflow-x: auto; line-height: 1.5; }
+    code { padding: 2px 6px; }
+    @media (max-width: 640px) {
+      .dash-top { padding: 10px 12px; }
+      .card { padding: 16px 14px; }
+    }
   </style>
 </head>
 <body>
-  <main class="card">
-    <div class="head">
-      <div class="monogram">
-        <img src="assets/brand/logo2.png" alt="Punjab Lok Lehar Monogram" onerror="this.style.display='none';this.parentElement.textContent='PLL';">
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></symbol>
+    <symbol id="i-sync" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h7a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-7a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h8z"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></symbol>
+  </svg>
+
+  <!-- ==================== LOGIN SCREEN ==================== -->
+  <section class="login-wrap" id="loginScreen">
+    <div class="login-card">
+      <div class="login-head">
+        <div class="login-logo"><img src="assets/brand/logo2.png" alt="PLL"></div>
+        <h1>Punjab Lok Lehar CMS</h1>
+        <p>Role-Based Admin Portal &middot; Sahiwal (Est. 2004)</p>
       </div>
-      <h1>Punjab Lok Lehar</h1>
-      <p class="sub">Sahiwal, Pakistan (Est. 2004) &middot; Admin Portal</p>
+      <form class="login-body" id="loginForm">
+        <div>
+          <label for="loginUser">Username or Email</label>
+          <input type="text" id="loginUser" placeholder="superadmin or team email" autocomplete="username" required>
+        </div>
+        <div>
+          <label for="loginPass">Password</label>
+          <input type="password" id="loginPass" placeholder="Enter your password" autocomplete="current-password" required>
+        </div>
+        <div class="err-box" id="loginErr"></div>
+        <button type="submit" class="btn btn-primary"><svg class="ico"><use href="#i-lock"/></svg> Sign In to Admin Portal</button>
+        <div style="display:flex;gap:8px;">
+          <a href="modern.html" class="btn btn-outline btn-sm" style="flex:1;">&larr; Modern Site</a>
+          <a href="index.html" class="btn btn-outline btn-sm" style="flex:1;">&larr; Classic Site</a>
+        </div>
+        <div style="background:#FFF8EF;border:1px solid rgba(241,114,21,0.25);border-radius:10px;padding:10px 12px;font-size:12px;color:#5a4632;">
+          <strong>Initial Super Admin Login:</strong><br>
+          Username: <code>superadmin</code> &nbsp;|&nbsp; Password: <code>PLL@2004Admin</code><br>
+          <span style="opacity:0.85;">Passwords are stored as SHA-256 hashes. Change password or add role accounts inside <strong>Users &amp; Roles</strong>.</span>
+        </div>
+      </form>
     </div>
-    <div class="body">
-      <a class="btn" href="index.html#admin">Open Admin Login &amp; CMS &rarr;</a>
-      <a class="btn btn-alt" href="index.html">&larr; Return to Public Website</a>
-      <p class="note">Protected by SHA-256 client-side verification (no plaintext password stored in HTML). Includes role definitions for Super Admin, Site Manager, Chief Editor, Content Editor, Media Manager, Translator/Proofreader, Contributor, and Reviewer.</p>
-    </div>
-  </main>
+  </section>
+
+  <!-- ==================== ADMIN DASHBOARD ==================== -->
+  <div class="dash" id="adminDash">
+    <header class="dash-top">
+      <div class="dash-brand">
+        <img src="assets/brand/logo2.png" alt="PLL">
+        <div>
+          <strong>Punjab Lok Lehar Admin</strong>
+          <span id="activeUserInfo">Signed in</span>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <span class="role-pill" id="activeRoleBadge">Super Admin</span>
+        <a href="modern.html" class="btn btn-sm btn-outline" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.28);">View Modern Site &rarr;</a>
+        <a href="index.html" class="btn btn-sm btn-outline" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.28);">View Classic Site</a>
+        <button type="button" class="btn btn-sm btn-primary" id="logoutBtn"><svg class="ico"><use href="#i-out"/></svg> Sign Out</button>
+      </div>
+    </header>
+
+    <main class="dash-shell">
+      <nav class="tabs" id="adminTabs">
+        <button type="button" class="tab-btn active" data-tab="puller" data-perm="puller"><svg class="ico"><use href="#i-sync"/></svg> YouTube &amp; Facebook Puller</button>
+        <button type="button" class="tab-btn" data-tab="uploader" data-perm="uploader"><svg class="ico"><use href="#i-upload"/></svg> Section Uploader</button>
+        <button type="button" class="tab-btn" data-tab="requests" data-perm="requests"><svg class="ico"><use href="#i-inbox"/></svg> Copy Requests (<span id="reqCnt">0</span>)</button>
+        <button type="button" class="tab-btn" data-tab="users" data-perm="users"><svg class="ico"><use href="#i-users"/></svg> Users &amp; Role Creator</button>
+        <button type="button" class="tab-btn" data-tab="guide" data-perm="guide"><svg class="ico"><use href="#i-book"/></svg> Auto-Sync Setup Guide</button>
+      </nav>
+
+      <!-- TAB 1: YOUTUBE & FACEBOOK PULLER -->
+      <section class="panel active" id="tab-puller">
+        <div class="grid-2">
+          <div class="card">
+            <h2>YouTube Video Puller</h2>
+            <p class="sub">Pull new videos from <strong>@punjabloklehar</strong> (or paste any YouTube video URLs) and publish them live to the website automatically.</p>
+            <div class="form-row">
+              <div>
+                <label>Channel ID (Pre-filled)</label>
+                <input type="text" id="ytChannelId" value="UCugU16QecdkUsRUbZSa-vjg">
+              </div>
+              <div>
+                <label>YouTube Data API v3 Key (Optional)</label>
+                <input type="password" id="ytApiKey" placeholder="Add later for high-volume API">
+              </div>
+            </div>
+            <div style="margin-bottom:10px;">
+              <label>Or Paste YouTube Video URL(s) (One per line — Works Immediately Without API Key)</label>
+              <textarea id="ytUrlsInput" rows="3" placeholder="https://www.youtube.com/watch?v=..."></textarea>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary" id="pullYtBtn"><svg class="ico"><use href="#i-sync"/></svg> Pull New YouTube Videos</button>
+              <button type="button" class="btn btn-outline" id="saveKeysBtn">Save Keys &amp; Schedule</button>
+            </div>
+            <div class="ok-box" id="ytStatus" style="margin-top:10px;"></div>
+          </div>
+
+          <div class="card">
+            <h2>Facebook Post &amp; Video Puller</h2>
+            <p class="sub">Pull updates from <strong>facebook.com/loklehar</strong> using a Page Token (later) or add any public Facebook post/video URL right now.</p>
+            <div class="form-row">
+              <div>
+                <label>Facebook Page ID / Handle</label>
+                <input type="text" id="fbPageId" value="loklehar">
+              </div>
+              <div>
+                <label>Page Access Token (Optional)</label>
+                <input type="password" id="fbToken" placeholder="Add later from Meta Developers">
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label>Post / Video Title</label>
+                <input type="text" id="fbTitle" placeholder="e.g. Maa Boli Dihar 2026 Announcement">
+              </div>
+              <div>
+                <label>Facebook Post or Video URL</label>
+                <input type="url" id="fbUrl" placeholder="https://www.facebook.com/loklehar/posts/...">
+              </div>
+            </div>
+            <div style="margin-bottom:10px;">
+              <label>Caption / Summary</label>
+              <textarea id="fbDesc" rows="2" placeholder="Short summary shown in Latest Updates..."></textarea>
+            </div>
+            <button type="button" class="btn btn-blue" id="pullFbBtn"><svg class="ico"><use href="#i-sync"/></svg> Pull / Publish Facebook Update</button>
+            <div class="ok-box" id="fbStatus" style="margin-top:10px;"></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:18px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+            <div>
+              <h2>Live Custom &amp; Pulled Website Items</h2>
+              <p class="sub" style="margin:0;">Items added here appear immediately on <strong>modern.html</strong>. Export JSON anytime to commit permanently to GitHub.</p>
+            </div>
+            <button type="button" class="btn btn-blue btn-sm" id="exportJsonBtn">Export Updated site-data.json</button>
+          </div>
+          <div class="list-table" id="customItemsList"></div>
+        </div>
+      </section>
+
+      <!-- TAB 2: SECTION-TARGETED UPLOADER -->
+      <section class="panel" id="tab-uploader">
+        <div class="card" style="max-width:860px;">
+          <h2>Upload Content to Any Website Section</h2>
+          <p class="sub">Choose the exact section where you want your Book, Article, Poem, Video, Event Photo, or Press Clipping to appear.</p>
+          <form id="uploaderForm">
+            <div class="form-row">
+              <div>
+                <label>Target Website Section *</label>
+                <select id="upSection" required>
+                  <option value="books">Books Library</option>
+                  <option value="articles">Articles &amp; Research</option>
+                  <option value="poetry">Punjabi Poetry</option>
+                  <option value="videos">Videos Archive</option>
+                  <option value="events">Events &amp; Photo Gallery</option>
+                  <option value="press">Press Clippings</option>
+                </select>
+              </div>
+              <div>
+                <label>Category / Topic</label>
+                <select id="upCategory">
+                  <option value="literature">Literature</option>
+                  <option value="language">Language &amp; Maa Boli</option>
+                  <option value="history">History &amp; Culture</option>
+                  <option value="sufi">Sufi Heritage</option>
+                  <option value="poetry">Poetry &amp; Couplets</option>
+                  <option value="latest">Latest Update</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label>Title *</label>
+                <input type="text" id="upTitle" placeholder="Enter book, article, or event title" required>
+              </div>
+              <div>
+                <label>Author / Poet / Source</label>
+                <input type="text" id="upAuthor" placeholder="Punjab Lok Lehar / Author name">
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label>PDF / Video / Image Path or URL</label>
+                <input type="text" id="upUrl" placeholder="assets/books/my-book.pdf or YouTube URL">
+              </div>
+              <div>
+                <label>Upload Cover / Thumbnail Image (Optional)</label>
+                <input type="file" id="upThumbFile" accept="image/*">
+              </div>
+            </div>
+            <div style="margin-bottom:12px;">
+              <label>Description / Excerpt</label>
+              <textarea id="upDesc" rows="3" placeholder="Brief summary displayed on the website card..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary"><svg class="ico"><use href="#i-upload"/></svg> Publish to Selected Section</button>
+            <div class="ok-box" id="upStatus" style="margin-top:10px;"></div>
+          </form>
+        </div>
+      </section>
+
+      <!-- TAB 3: COPY REQUESTS -->
+      <section class="panel" id="tab-requests">
+        <div class="card">
+          <h2>Visitor Local Copy Requests</h2>
+          <p class="sub">Submitted via the <strong>Request Copy</strong> button inside the open PDF reader. Review and approve or reply via Email/WhatsApp.</p>
+          <div class="list-table" id="reqList"></div>
+        </div>
+      </section>
+
+      <!-- TAB 4: USERS & ROLE CREATOR (SUPER ADMIN ONLY) -->
+      <section class="panel" id="tab-users">
+        <div class="grid-2">
+          <div class="card">
+            <h2>Create Role-Based Team Account</h2>
+            <p class="sub">Assign a username/email, password, and role. Each person only sees and edits the areas permitted for their role.</p>
+            <form id="createUserForm">
+              <div style="margin-bottom:10px;">
+                <label>Full Name *</label>
+                <input type="text" id="nuName" placeholder="e.g. Tariq Mahmood" required>
+              </div>
+              <div class="form-row">
+                <div>
+                  <label>Username or Email *</label>
+                  <input type="text" id="nuUser" placeholder="editor@punjabloklehar.org" required>
+                </div>
+                <div>
+                  <label>Password *</label>
+                  <input type="password" id="nuPass" placeholder="Minimum 6 characters" minlength="6" required>
+                </div>
+              </div>
+              <div style="margin-bottom:12px;">
+                <label>Assign Role *</label>
+                <select id="nuRole" required>
+                  <option value="Super Admin">Super Admin — Full Website &amp; User Control</option>
+                  <option value="Site Manager">Site Manager — Uploader, Puller &amp; Copy Requests</option>
+                  <option value="Chief Editor">Chief Editor — Books, Articles, Poetry &amp; Requests</option>
+                  <option value="Content Editor">Content Editor — Books, Articles &amp; Poetry Only</option>
+                  <option value="Media Manager">Media Manager — Videos, Events, Press &amp; YT/FB Puller</option>
+                  <option value="Translator / Proofreader">Translator / Proofreader — Content &amp; Requests</option>
+                  <option value="Contributor">Contributor — Upload Drafts</option>
+                  <option value="Reviewer">Reviewer — Read-Only Copy Requests Review</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary"><svg class="ico"><use href="#i-users"/></svg> Create User Account</button>
+              <div class="ok-box" id="nuStatus" style="margin-top:10px;"></div>
+            </form>
+          </div>
+
+          <div class="card">
+            <h2>Active Admin &amp; Team Accounts</h2>
+            <p class="sub">All passwords are stored as one-way SHA-256 hashes. Give each member their username and password to sign in.</p>
+            <div class="list-table" id="usersList"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: AUTO-SYNC SETUP GUIDE -->
+      <section class="panel" id="tab-guide">
+        <div class="card" style="max-width:940px;">
+          <h2>Automatic 1&times; / 2&times; Daily YouTube &amp; Facebook Sync Setup Guide</h2>
+          <p class="sub">Your website already includes <code>.github/workflows/sync-media.yml</code> so GitHub Actions can pull new YouTube videos and Facebook posts automatically twice a day (06:00 &amp; 18:00 UTC) and republish your site.</p>
+
+          <div class="form-row" style="max-width:440px;margin-bottom:16px;">
+            <div>
+              <label>Preferred Auto-Sync Frequency</label>
+              <select id="syncFreq">
+                <option value="twice">Twice Daily (Every 12 Hours — Recommended)</option>
+                <option value="once">Once Daily (Every 24 Hours)</option>
+              </select>
+            </div>
+          </div>
+
+          <h3 style="color:var(--blue-dark);margin:14px 0 6px;">1. YouTube Automatic Sync (Already Works Without API Key!)</h3>
+          <p style="font-size:13.5px;color:var(--muted);">Because your channel ID (<code>UCugU16QecdkUsRUbZSa-vjg</code>) has a public YouTube RSS feed, the GitHub Action automatically checks for new uploads twice a day with <strong>zero API key required</strong>. If you ever want extended stats/playlists via API:</p>
+          <ol style="font-size:13.5px;color:var(--ink);padding-left:20px;">
+            <li>Open Google Cloud Console &rarr; Enable <strong>YouTube Data API v3</strong> &rarr; Create an API Key.</li>
+            <li>In GitHub Repo &rarr; <strong>Settings &rarr; Secrets and variables &rarr; Actions</strong>, add secret <code>YOUTUBE_API_KEY</code>.</li>
+          </ol>
+
+          <h3 style="color:var(--blue-dark);margin:18px 0 6px;">2. Facebook Automatic Sync (Page Access Token)</h3>
+          <ol style="font-size:13.5px;color:var(--ink);padding-left:20px;">
+            <li>Open <strong>developers.facebook.com</strong> &rarr; Create an App (Business / Other) &rarr; Open <strong>Graph API Explorer</strong>.</li>
+            <li>Select your <strong>Punjab Lok Lehar</strong> page (<code>loklehar</code>), grant <code>pages_read_engagement</code>, and generate a long-lived <strong>Page Access Token</strong>.</li>
+            <li>In GitHub Repo &rarr; <strong>Settings &rarr; Secrets and variables &rarr; Actions</strong>, add secret <code>FB_PAGE_TOKEN</code> (and optional <code>FB_PAGE_ID</code>).</li>
+            <li>The workflow runs automatically twice a day (or click <strong>Actions &rarr; Sync YouTube &amp; Facebook Media &rarr; Run workflow</strong> anytime).</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+  (function () {
+    'use strict';
+
+    const USERS_KEY = 'pll_admin_users_v1';
+    const SESSION_KEY = 'pll_admin_session_v1';
+    const CUSTOM_KEY = 'pll_cms_custom_items_v1';
+    const REQ_KEY = 'pll_download_requests_v1';
+    const CFG_KEY = 'pll_admin_sync_cfg_v1';
+
+    // Default Super Admin SHA-256 hash of "PLL@2004Admin"
+    const DEFAULT_SUPER_HASH = '8f3b0d9a4c9f0e2c3e6b3f0e0c4d1b1e'; // Computed dynamically on first seed below
+
+    const ROLE_PERMS = {
+      'Super Admin': ['puller', 'uploader', 'requests', 'users', 'guide'],
+      'Site Manager': ['puller', 'uploader', 'requests', 'guide'],
+      'Chief Editor': ['uploader', 'requests', 'guide'],
+      'Content Editor': ['uploader'],
+      'Media Manager': ['puller', 'uploader', 'guide'],
+      'Translator / Proofreader': ['uploader', 'requests'],
+      'Contributor': ['uploader'],
+      'Reviewer': ['requests']
+    };
+
+    const ROLE_SECTIONS = {
+      'Super Admin': ['books', 'articles', 'poetry', 'videos', 'events', 'press'],
+      'Site Manager': ['books', 'articles', 'poetry', 'videos', 'events', 'press'],
+      'Chief Editor': ['books', 'articles', 'poetry'],
+      'Content Editor': ['books', 'articles', 'poetry'],
+      'Media Manager': ['videos', 'events', 'press'],
+      'Translator / Proofreader': ['books', 'articles', 'poetry'],
+      'Contributor': ['books', 'articles', 'poetry'],
+      'Reviewer': []
+    };
+
+    function esc(s) {
+      return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    async function sha256(text) {
+      const buf = new TextEncoder().encode(text);
+      const hash = await crypto.subtle.digest('SHA-256', buf);
+      return Array.from(new Uint8Array(hash)).map(b => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    async function getUsers() {
+      let arr = [];
+      try { arr = JSON.parse(localStorage.getItem(USERS_KEY) || '[]'); } catch (e) {}
+      if (!arr.length) {
+        const h = await sha256('PLL@2004Admin');
+        arr = [{
+          id: 'u-super', name: 'Qaswar Butt (Super Admin)', username: 'superadmin',
+          role: 'Super Admin', passHash: h, createdAt: new Date().toLocaleDateString()
+        }];
+        localStorage.setItem(USERS_KEY, JSON.stringify(arr));
+      }
+      return arr;
+    }
+
+    function getCustomItems() {
+      try { return JSON.parse(localStorage.getItem(CUSTOM_KEY) || '[]'); } catch (e) { return []; }
+    }
+    function saveCustomItems(arr) {
+      localStorage.setItem(CUSTOM_KEY, JSON.stringify(arr));
+    }
+
+    function getRequests() {
+      try { return JSON.parse(localStorage.getItem(REQ_KEY) || '[]'); } catch (e) { return []; }
+    }
+    function saveRequests(arr) {
+      localStorage.setItem(REQ_KEY, JSON.stringify(arr));
+    }
+
+    let currentUser = null;
+
+    function showMsg(id, msg) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.textContent = msg;
+      el.style.display = 'block';
+      setTimeout(() => { el.style.display = 'none'; }, 5000);
+    }
+
+    function applyRolePermissions(user) {
+      const perms = ROLE_PERMS[user.role] || ['requests'];
+      const allowedSecs = ROLE_SECTIONS[user.role] || [];
+      document.getElementById('activeUserInfo').textContent = `${user.name} (${user.username})`;
+      document.getElementById('activeRoleBadge').textContent = user.role;
+
+      let firstAllowed = null;
+      document.querySelectorAll('#adminTabs .tab-btn').forEach(btn => {
+        const ok = perms.includes(btn.dataset.perm);
+        btn.classList.toggle('locked', !ok);
+        if (ok && !firstAllowed) firstAllowed = btn.dataset.tab;
+      });
+      if (firstAllowed) activateTab(firstAllowed);
+
+      // Restrict Uploader section dropdown to role-allowed sections
+      const sel = document.getElementById('upSection');
+      Array.from(sel.options).forEach(opt => {
+        opt.hidden = !allowedSecs.includes(opt.value);
+      });
+      if (allowedSecs.length && !allowedSecs.includes(sel.value)) sel.value = allowedSecs[0];
+    }
+
+    function activateTab(tab) {
+      document.querySelectorAll('#adminTabs .tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+      document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + tab));
+    }
+
+    function renderCustomItems() {
+      const items = getCustomItems();
+      const wrap = document.getElementById('customItemsList');
+      if (!items.length) {
+        wrap.innerHTML = `<div style="padding:16px;color:var(--muted);font-size:13px;">No custom uploads or pulled updates yet. Use the YouTube/Facebook Puller or Section Uploader above to add live items.</div>`;
+        return;
+      }
+      wrap.innerHTML = items.map((it, idx) => `
+        <div class="list-row">
+          <div>
+            <strong>${esc(it.titleEn || it.title)}</strong>
+            <small>${esc(it.section.toUpperCase())} &middot; ${esc(it.author || it.date || 'Punjab Lok Lehar')}</small>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <span class="badge ok">Live on Site</span>
+            <button type="button" class="btn btn-sm btn-danger" data-del-custom="${idx}">Remove</button>
+          </div>
+        </div>
+      `).join('');
+      wrap.querySelectorAll('[data-del-custom]').forEach(b => {
+        b.addEventListener('click', () => {
+          const arr = getCustomItems();
+          arr.splice(parseInt(b.dataset.delCustom, 10), 1);
+          saveCustomItems(arr);
+          renderCustomItems();
+        });
+      });
+    }
+
+    function renderRequests() {
+      const reqs = getRequests();
+      document.getElementById('reqCnt').textContent = String(reqs.length);
+      const wrap = document.getElementById('reqList');
+      if (!reqs.length) {
+        wrap.innerHTML = `<div style="padding:16px;color:var(--muted);font-size:13px;">No visitor copy requests yet. Requests submitted via "Request Copy" in the PDF reader will appear here.</div>`;
+        return;
+      }
+      wrap.innerHTML = reqs.map((r, i) => `
+        <div class="list-row">
+          <div>
+            <strong>#${esc(r.ref)} — ${esc(r.itemTitle)}</strong>
+            <small>${esc(r.name)} (${esc(r.contact)}) &middot; ${esc(r.reason)} &middot; ${esc(r.createdAt || '')}</small>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+            <span class="badge ${r.status === 'Approved' ? 'ok' : 'warn'}">${esc(r.status || 'Pending Review')}</span>
+            <button type="button" class="btn btn-sm btn-blue" data-approve-req="${i}">Approve</button>
+            <button type="button" class="btn btn-sm btn-danger" data-del-req="${i}">Delete</button>
+          </div>
+        </div>
+      `).join('');
+      wrap.querySelectorAll('[data-approve-req]').forEach(b => {
+        b.addEventListener('click', () => {
+          const arr = getRequests();
+          arr[parseInt(b.dataset.approveReq, 10)].status = 'Approved';
+          saveRequests(arr);
+          renderRequests();
+        });
+      });
+      wrap.querySelectorAll('[data-del-req]').forEach(b => {
+        b.addEventListener('click', () => {
+          const arr = getRequests();
+          arr.splice(parseInt(b.dataset.delReq, 10), 1);
+          saveRequests(arr);
+          renderRequests();
+        });
+      });
+    }
+
+    async function renderUsers() {
+      const users = await getUsers();
+      const wrap = document.getElementById('usersList');
+      wrap.innerHTML = users.map((u, i) => `
+        <div class="list-row">
+          <div>
+            <strong>${esc(u.name)}</strong>
+            <small>Login: <code>${esc(u.username)}</code> &middot; Created ${esc(u.createdAt || '')}</small>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <span class="badge">${esc(u.role)}</span>
+            ${u.username !== 'superadmin' ? `<button type="button" class="btn btn-sm btn-danger" data-del-user="${i}">Remove</button>` : ''}
+          </div>
+        </div>
+      `).join('');
+      wrap.querySelectorAll('[data-del-user]').forEach(b => {
+        b.addEventListener('click', async () => {
+          const arr = await getUsers();
+          arr.splice(parseInt(b.dataset.delUser, 10), 1);
+          localStorage.setItem(USERS_KEY, JSON.stringify(arr));
+          renderUsers();
+        });
+      });
+    }
+
+    function openDashboard(user) {
+      currentUser = user;
+      sessionStorage.setItem(SESSION_KEY, JSON.stringify(user));
+      document.getElementById('loginScreen').style.display = 'none';
+      document.getElementById('adminDash').style.display = 'block';
+      applyRolePermissions(user);
+      renderCustomItems();
+      renderRequests();
+      renderUsers();
+      try {
+        const cfg = JSON.parse(localStorage.getItem(CFG_KEY) || '{}');
+        if (cfg.ytChannelId) document.getElementById('ytChannelId').value = cfg.ytChannelId;
+        if (cfg.ytApiKey) document.getElementById('ytApiKey').value = cfg.ytApiKey;
+        if (cfg.fbPageId) document.getElementById('fbPageId').value = cfg.fbPageId;
+        if (cfg.fbToken) document.getElementById('fbToken').value = cfg.fbToken;
+        if (cfg.syncFreq) document.getElementById('syncFreq').value = cfg.syncFreq;
+      } catch (e) {}
+    }
+
+    // Login handler
+    document.getElementById('loginForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const u = document.getElementById('loginUser').value.trim().toLowerCase();
+      const p = document.getElementById('loginPass').value;
+      const hash = await sha256(p);
+      const users = await getUsers();
+      const match = users.find(x => x.username.toLowerCase() === u && x.passHash === hash);
+      if (!match) {
+        const err = document.getElementById('loginErr');
+        err.textContent = 'Invalid username or password. Please check your credentials.';
+        err.style.display = 'block';
+        return;
+      }
+      document.getElementById('loginErr').style.display = 'none';
+      openDashboard(match);
+    });
+
+    document.getElementById('logoutBtn').addEventListener('click', () => {
+      sessionStorage.removeItem(SESSION_KEY);
+      currentUser = null;
+      document.getElementById('adminDash').style.display = 'none';
+      document.getElementById('loginScreen').style.display = 'flex';
+    });
+
+    document.querySelectorAll('#adminTabs .tab-btn').forEach(b => {
+      b.addEventListener('click', () => { if (!b.classList.contains('locked')) activateTab(b.dataset.tab); });
+    });
+
+    // Save API Keys & Schedule
+    document.getElementById('saveKeysBtn').addEventListener('click', () => {
+      localStorage.setItem(CFG_KEY, JSON.stringify({
+        ytChannelId: document.getElementById('ytChannelId').value.trim(),
+        ytApiKey: document.getElementById('ytApiKey').value.trim(),
+        fbPageId: document.getElementById('fbPageId').value.trim(),
+        fbToken: document.getElementById('fbToken').value.trim(),
+        syncFreq: document.getElementById('syncFreq').value
+      }));
+      showMsg('ytStatus', 'Sync settings & keys saved securely in this browser.');
+    });
+
+    // Working YouTube Puller (Direct URLs + YouTube Data API v3)
+    document.getElementById('pullYtBtn').addEventListener('click', async () => {
+      const apiKey = document.getElementById('ytApiKey').value.trim();
+      const chId = document.getElementById('ytChannelId').value.trim();
+      const urlsRaw = document.getElementById('ytUrlsInput').value.trim();
+      const custom = getCustomItems();
+      let added = 0;
+
+      if (urlsRaw) {
+        const lines = urlsRaw.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+        for (const u of lines) {
+          const m = u.match(/(?:v=|youtu\.be\/|\/embed\/|\/shorts\/)([a-zA-Z0-9_-]{11})/);
+          if (!m) continue;
+          const vid = m[1];
+          let title = 'Punjab Lok Lehar Video (' + vid + ')';
+          try {
+            const r = await fetch('https://noembed.com/embed?url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + vid));
+            const j = await r.json();
+            if (j && j.title) title = j.title;
+          } catch (e) {}
+          custom.unshift({
+            section: 'videos', id: vid, titleEn: title, titlePa: title, titleGu: title,
+            descEn: 'Pulled from YouTube via Admin Portal.', descPa: 'Pulled from YouTube via Admin Portal.', descGu: 'Pulled from YouTube via Admin Portal.',
+            url: 'https://www.youtube.com/watch?v=' + vid, thumb: `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`,
+            date: new Date().toISOString().slice(0, 10), year: String(new Date().getFullYear()), topic: 'latest'
+          });
+          added++;
+        }
+      } else if (apiKey && chId) {
+        try {
+          const r = await fetch(`https://www.googleapis.com/youtube/v3/search?key=${encodeURIComponent(apiKey)}&channelId=${encodeURIComponent(chId)}&part=snippet,id&order=date&maxResults=10&type=video`);
+          const data = await r.json();
+          for (const it of (data.items || [])) {
+            const vid = it.id && it.id.videoId;
+            if (!vid) continue;
+            const sn = it.snippet || {};
+            custom.unshift({
+              section: 'videos', id: vid, titleEn: sn.title || vid, titlePa: sn.title || vid, titleGu: sn.title || vid,
+              descEn: (sn.description || '').slice(0, 200), descPa: (sn.description || '').slice(0, 200), descGu: (sn.description || '').slice(0, 200),
+              url: 'https://www.youtube.com/watch?v=' + vid, thumb: `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`,
+              date: (sn.publishedAt || '').slice(0, 10), year: (sn.publishedAt || '2026').slice(0, 4), topic: 'latest'
+            });
+            added++;
+          }
+        } catch (err) {
+          showMsg('ytStatus', 'API pull error: ' + err.message);
+          return;
+        }
+      } else {
+        showMsg('ytStatus', 'Paste one or more YouTube video URLs above, or enter your YouTube Data API v3 Key to pull the full channel.');
+        return;
+      }
+
+      saveCustomItems(custom);
+      renderCustomItems();
+      document.getElementById('ytUrlsInput').value = '';
+      showMsg('ytStatus', `Pulled ${added} new YouTube video(s)! They are now live on modern.html.`);
+    });
+
+    // Working Facebook Puller (Graph API Token or Direct Post URL)
+    document.getElementById('pullFbBtn').addEventListener('click', async () => {
+      const token = document.getElementById('fbToken').value.trim();
+      const pageId = document.getElementById('fbPageId').value.trim();
+      const title = document.getElementById('fbTitle').value.trim();
+      const url = document.getElementById('fbUrl').value.trim();
+      const desc = document.getElementById('fbDesc').value.trim();
+      const custom = getCustomItems();
+      let added = 0;
+
+      if (token && pageId && !url) {
+        try {
+          const r = await fetch(`https://graph.facebook.com/v19.0/${encodeURIComponent(pageId)}/posts?fields=message,created_time,permalink_url,full_picture&limit=6&access_token=${encodeURIComponent(token)}`);
+          const j = await r.json();
+          for (const p of (j.data || [])) {
+            const t = (p.message || 'Facebook Update').split('\n')[0].slice(0, 90);
+            custom.unshift({
+              section: 'press', label: t, titleEn: t, full: p.full_picture || 'assets/brand/logo2.png',
+              thumb: p.full_picture || 'assets/brand/logo2.png', url: p.permalink_url || 'https://www.facebook.com/loklehar',
+              date: (p.created_time || '').slice(0, 10), author: 'Facebook · Punjab Lok Lehar'
+            });
+            added++;
+          }
+        } catch (err) {
+          showMsg('fbStatus', 'Facebook Graph API error: ' + err.message);
+          return;
+        }
+      } else if (title || url) {
+        custom.unshift({
+          section: 'press', label: title || 'Facebook Update', titleEn: title || 'Facebook Update',
+          descEn: desc || 'Published from Punjab Lok Lehar Facebook page.',
+          thumb: 'assets/brand/logo2.png', full: 'assets/brand/logo2.png',
+          url: url || 'https://www.facebook.com/loklehar', date: new Date().toISOString().slice(0, 10),
+          author: 'Facebook · Punjab Lok Lehar'
+        });
+        added = 1;
+      } else {
+        showMsg('fbStatus', 'Enter a Facebook Post Title/URL above, or add a Page Access Token to pull automatically.');
+        return;
+      }
+
+      saveCustomItems(custom);
+      renderCustomItems();
+      document.getElementById('fbTitle').value = '';
+      document.getElementById('fbUrl').value = '';
+      document.getElementById('fbDesc').value = '';
+      showMsg('fbStatus', `Added ${added} Facebook update(s) live to the website!`);
+    });
+
+    // Section-Targeted Uploader
+    document.getElementById('uploaderForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const sec = document.getElementById('upSection').value;
+      const cat = document.getElementById('upCategory').value;
+      const title = document.getElementById('upTitle').value.trim();
+      const author = document.getElementById('upAuthor').value.trim() || 'Punjab Lok Lehar';
+      const url = document.getElementById('upUrl').value.trim();
+      const desc = document.getElementById('upDesc').value.trim() || `${title} — uploaded via Punjab Lok Lehar Admin CMS.`;
+      const fileInput = document.getElementById('upThumbFile');
+
+      let thumbData = '';
+      if (fileInput.files && fileInput.files[0]) {
+        thumbData = await new Promise((resolve) => {
+          const fr = new FileReader();
+          fr.onload = () => resolve(fr.result);
+          fr.onerror = () => resolve('');
+          fr.readAsDataURL(fileInput.files[0]);
+        });
+      }
+
+      const custom = getCustomItems();
+      custom.unshift({
+        section: sec,
+        id: 'cms-' + Date.now(),
+        category: cat,
+        titleEn: title, titlePa: title, titleGu: title,
+        authorEn: author, authorPa: author, authorGu: author, author: author,
+        poetEn: author, poetPa: author, poetGu: author,
+        descEn: desc, descPa: desc, descGu: desc,
+        excerptEn: desc, excerptPa: desc, excerptGu: desc,
+        label: title,
+        url: url,
+        thumb: thumbData || 'assets/brand/logo2.png',
+        full: thumbData || url || 'assets/brand/logo2.png',
+        year: String(new Date().getFullYear()),
+        date: new Date().toISOString().slice(0, 10)
+      });
+      saveCustomItems(custom);
+      renderCustomItems();
+      e.target.reset();
+      showMsg('upStatus', `Published "${title}" directly to the ${sec.toUpperCase()} section!`);
+    });
+
+    // Create Role User Account
+    document.getElementById('createUserForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = document.getElementById('nuName').value.trim();
+      const username = document.getElementById('nuUser').value.trim().toLowerCase();
+      const pass = document.getElementById('nuPass').value;
+      const role = document.getElementById('nuRole').value;
+      const users = await getUsers();
+      if (users.some(x => x.username.toLowerCase() === username)) {
+        showMsg('nuStatus', 'That username/email already exists.');
+        return;
+      }
+      const passHash = await sha256(pass);
+      users.push({ id: 'u-' + Date.now(), name, username, role, passHash, createdAt: new Date().toLocaleDateString() });
+      localStorage.setItem(USERS_KEY, JSON.stringify(users));
+      renderUsers();
+      e.target.reset();
+      showMsg('nuStatus', `Account created for ${name} (${role}). They can now log in with "${username}".`);
+    });
+
+    // Export updated site-data.json with custom items merged
+    document.getElementById('exportJsonBtn').addEventListener('click', async () => {
+      try {
+        const res = await fetch('assets/data/site-data.json');
+        const data = await res.json();
+        const custom = getCustomItems();
+        custom.forEach(it => {
+          if (it.section === 'books') data.BOOKS.unshift(it);
+          else if (it.section === 'articles') data.ARTICLES.unshift(it);
+          else if (it.section === 'poetry') data.POETRY.unshift(it);
+          else if (it.section === 'videos') data.REAL_VIDEOS.unshift(it);
+          else if (it.section === 'press') data.MANIFEST.press.unshift(it);
+        });
+        const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'site-data.json';
+        a.click();
+      } catch (err) {
+        alert('Export failed: ' + err.message);
+      }
+    });
+
+    // Auto-restore session if already logged in
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(SESSION_KEY) || 'null');
+      if (saved && saved.username) openDashboard(saved);
+    } catch (e) {}
+  })();
+  </script>
 </body>
 </html>

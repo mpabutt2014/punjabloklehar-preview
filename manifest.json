@@ -14,7 +14,7 @@
   "books": [
     {
       "id": "pll-book-gwachkath",
-      "category": "books",
+      "category": "literature",
       "titleEn": "Gawachi Kath",
       "titlePa": "گواچی کتھ",
       "titleGu": "ਗੁਆਚੀ ਕਥ",
@@ -34,7 +34,7 @@
     },
     {
       "id": "pll-book-kalbuliandi",
-      "category": "books",
+      "category": "literature",
       "titleEn": "Kal Buliandi",
       "titlePa": "کل بلندی",
       "titleGu": "ਕੱਲ੍ਹ ਬੁਲੰਦੀ",
@@ -54,7 +54,7 @@
     },
     {
       "id": "pll-book-dohlay",
-      "category": "books",
+      "category": "poetry",
       "titleEn": "Dohlay — Folk & Sufi Couplets",
       "titlePa": "ڈوہڑے — لوک تے صوفی شاعری",
       "titleGu": "ਦੋਹੜੇ — ਲੋਕ ਤੇ ਸੂਫ਼ੀ ਸ਼ਾਇਰੀ",
@@ -69,12 +69,12 @@
       "descPa": "Collection of traditional Punjabi dohlay (couplets).",
       "descGu": "Collection of traditional Punjabi dohlay (couplets).",
       "url": "assets/books/dohlay.pdf",
-      "thumb": "",
+      "thumb": "assets/books/thumbs/dohlay.png",
       "sizeKB": 1567
     },
     {
       "id": "pll-book-baba-farid-ganj-shakkarr",
-      "category": "editions",
+      "category": "sufi",
       "titleEn": "Baba Farid Ganj-e-Shakar — Special Edition",
       "titlePa": "بابا فرید گنج شکرؒ — خاص شمارہ",
       "titleGu": "ਬਾਬਾ ਫ਼ਰੀਦ ਗੰਜ-ਏ-ਸ਼ਕਰ — ਵਿਸ਼ੇਸ਼ ਅੰਕ",
@@ -100,7 +100,7 @@
       "titleEn": "21 Feb TY Punjabi Zabaan",
       "titlePa": "21 Feb TY Punjabi Zabaan",
       "titleGu": "21 Feb TY Punjabi Zabaan",
-      "author": "Zahid Husssain",
+      "author": "Zahid Hussain",
       "script": "Shahmukhi Punjabi",
       "excerptEn": "Article by Zahid Husssain — Punjab Lok Lehar (314 KB PDF).",
       "url": "assets/articles/21-feb-ty-punjabi-zabaan-by-zahid-husssain.pdf",
@@ -113,9 +113,9 @@
       "titleEn": "Akhyaa Bakhyaa",
       "titlePa": "Akhyaa Bakhyaa",
       "titleGu": "Akhyaa Bakhyaa",
-      "author": "Qaswar butt",
+      "author": "Qaswar Butt",
       "script": "Shahmukhi Punjabi",
-      "excerptEn": "Article by Qaswar butt — Punjab Lok Lehar (201 KB PDF).",
+      "excerptEn": "Article by Qaswar Butt — Punjab Lok Lehar (201 KB PDF).",
       "url": "assets/articles/akhyaa-bakhyaa-by-qaswar-butt.pdf",
       "thumb": "assets/articles/thumbs/akhyaa-bakhyaa-by-qaswar-butt.jpg",
       "sizeKB": 201
@@ -256,7 +256,7 @@
       "titleEn": "Lenday Punjab Dy jati ty jamati Maslay",
       "titlePa": "Lenday Punjab Dy jati ty jamati Maslay",
       "titleGu": "Lenday Punjab Dy jati ty jamati Maslay",
-      "author": "Prof.Ameer Hamza",
+      "author": "Prof. Ameer Hamza",
       "script": "Shahmukhi Punjabi",
       "excerptEn": "Article by Prof.Ameer Hamza — Punjab Lok Lehar (433 KB PDF).",
       "url": "assets/articles/lenday-punjab-dy-jati-ty-jamati-maslay-by-prof.ameer-hamza.pdf",
@@ -299,7 +299,7 @@
       "script": "Shahmukhi Punjabi",
       "excerptEn": "Article by Shafqat Tanveer Mirza — Punjab Lok Lehar (292 KB PDF).",
       "url": "assets/articles/maan-boli-di-lor-by-shafqat-tanveer-mirza.pdf",
-      "thumb": "assets/articles/thumbs/maan-boli-di-lor-by-parveen-malik.jpg",
+      "thumb": "assets/articles/thumbs/maan-boli-di-lor-by-shafqat-tanveer-mirza.jpg",
       "sizeKB": 292
     },
     {
@@ -572,7 +572,7 @@
       "script": "Shahmukhi Punjabi",
       "excerptEn": "Article by Punjab Lok Lehar — Punjab Lok Lehar (163 KB PDF).",
       "url": "assets/articles/punjabi-politics.pdf",
-      "thumb": "",
+      "thumb": "assets/articles/thumbs/punjabi-politics.jpg",
       "sizeKB": 163
     },
     {
@@ -581,7 +581,7 @@
       "titleEn": "SADDAA",
       "titlePa": "SADDAA",
       "titleGu": "SADDAA",
-      "author": "by Qaswar Butt",
+      "author": "Qaswar Butt",
       "script": "Shahmukhi Punjabi",
       "excerptEn": "Article by by Qaswar Butt — Punjab Lok Lehar (157 KB PDF).",
       "url": "assets/articles/saddaa-by-by-qaswar-buttpdf.pdf",
@@ -607,7 +607,7 @@
       "id": "pll-poe-aj-sanu-laray-muklaya-by-khwaja-ghulam-fareed",
       "category": "poetry",
       "titleEn": "Aj sanu laray muklaya",
-      "author": "khwaja ghulam fareed",
+      "author": "Khwaja Ghulam Fareed",
       "script": "Shahmukhi Punjabi",
       "excerptEn": "Kalam / Poetry by khwaja ghulam fareed — Punjab Lok Lehar (109 KB PDF).",
       "url": "assets/poetry/aj-sanu-laray-muklaya-by-khwaja-ghulam-fareed.pdf",
@@ -699,7 +699,7 @@
       "script": "Shahmukhi Punjabi",
       "excerptEn": "Kalam / Poetry by Abid Ameeq — Punjab Lok Lehar (72 KB PDF).",
       "url": "assets/poetry/nazam-by-abid-ameeq.pdf",
-      "thumb": "",
+      "thumb": "assets/poetry/thumbs/nazam-by-abid-ameeq.jpg",
       "sizeKB": 72
     },
     {
@@ -732,7 +732,7 @@
       "script": "Shahmukhi Punjabi",
       "excerptEn": "Kalam / Poetry by Zahoor Hussain Zahoor — Punjab Lok Lehar (169 KB PDF).",
       "url": "assets/poetry/nazam-by-zahoor-hussain-zahoor.pdf",
-      "thumb": "",
+      "thumb": "assets/poetry/thumbs/nazam-by-zahoor-hussain-zahoor.jpg",
       "sizeKB": 169
     },
     {
@@ -776,7 +776,7 @@
       "script": "Shahmukhi Punjabi",
       "excerptEn": "Kalam / Poetry by Ali Arshad Meer — Punjab Lok Lehar (123 KB PDF).",
       "url": "assets/poetry/nazam-by-ali-arshad-meer.pdf",
-      "thumb": "",
+      "thumb": "assets/poetry/thumbs/nazam-by-ali-arshad-meer.jpg",
       "sizeKB": 123
     },
     {
