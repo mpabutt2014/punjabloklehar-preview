@@ -251,6 +251,19 @@
         .pll-cr-footer-hint { display: none; }
       }
 
+      @media (max-height: 500px) and (orientation: landscape) {
+        .pll-cr-header { padding: 6px 12px; }
+        .pll-cr-toolbar { padding: 4px 10px; }
+        .pll-cr-footer { display: none; }
+      }
+      @media (max-width: 340px) {
+        .pll-cr-btn { padding: 5px 7px; font-size: 11px; }
+        .pll-cr-page-input { width: 38px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+      }
+
       @keyframes pllSpin { to { transform: rotate(360deg); } }
       @keyframes pllFadeIn { from { opacity: 0; } to { opacity: 1; } }
       @keyframes pllSlideUp { from { opacity: 0; transform: translateY(18px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }

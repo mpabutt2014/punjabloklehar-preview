@@ -763,6 +763,52 @@
       .lb-prev { left: 8px; }
       .lb-next { right: 8px; }
     }
+    /* ===== Universal Every-Phone Responsive Layer (280px Fold -> 320px SE -> 393px 14 Pro -> 430px Max -> Landscape -> Tablet -> 4K) ===== */
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body {
+      min-height: 100dvh;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      overflow-wrap: anywhere;
+    }
+    .topbar {
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-left: env(safe-area-inset-left, 0px);
+      padding-right: env(safe-area-inset-right, 0px);
+    }
+    .container {
+      padding-left: max(clamp(10px, 3vw, 20px), env(safe-area-inset-left, 0px));
+      padding-right: max(clamp(10px, 3vw, 20px), env(safe-area-inset-right, 0px));
+      container-type: inline-size;
+    }
+    .mobile-drawer-panel {
+      height: 100dvh;
+      overscroll-behavior: contain;
+      padding-top: calc(18px + env(safe-area-inset-top, 0px));
+      padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+    }
+    .qs-backdrop, .lb-backdrop { overscroll-behavior: contain; }
+    .qs-box { max-height: 82dvh; }
+    .lb-inner img { max-height: 76dvh; }
+    @media (pointer: coarse) {
+      .nav-btn, .drop-link, .chip, .btn, .lang-pill, .banner-dot { min-height: 40px; }
+      input, select, textarea { font-size: 16px; }
+    }
+    @media (max-width: 340px) {
+      .brand-logo-box { width: 32px; height: 32px; }
+      .brand-text strong { font-size: 14px; }
+      .stats-grid { grid-template-columns: 1fr; }
+      .media-press-strip { grid-template-columns: repeat(2, 1fr); }
+      .intro-mission-card h1 { font-size: 20px; }
+      .preview-switcher span, .preview-switcher a { font-size: 10px; padding: 3px 7px; }
+    }
+    @media (max-height: 500px) and (orientation: landscape) {
+      .topbar-inner { padding-top: 5px; padding-bottom: 5px; }
+      .banner-carousel { min-height: 140px; max-height: 52dvh; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
   </style>
 </head>
 <body>
