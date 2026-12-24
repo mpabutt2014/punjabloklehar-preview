@@ -1707,13 +1707,13 @@
         return;
       }
       grid.innerHTML = list.map((v, idx) => {
-        const ytId = v.id || v.ytId || (v.url && (v.url.match(/(?:v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/) || [])[1]) || '';
+        const ytId = v.mp4 ? '' : (v.id || v.ytId || (v.url && (v.url.match(/(?:v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/) || [])[1]) || '');
         const ytFallback = ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : 'assets/brand/homepage-clip-poster.png';
         const thumb = v.thumb || ytFallback;
         return `
           <article class="card">
             <div class="card-thumb" data-play-vid="${idx}">
-              <span class="badge-float">${v.duration ? esc(v.duration) : 'YouTube'}</span>
+              <span class="badge-float">${v.duration ? esc(v.duration) : (v.mp4 ? 'Archival MP4' : 'YouTube')}</span>
               <img src="${esc(thumb)}" alt="${esc(pick(v,'title'))}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${esc(ytFallback)}';">
             </div>
             <div class="card-body">
@@ -1728,14 +1728,23 @@
       grid.querySelectorAll('[data-play-vid]').forEach(el => {
         el.addEventListener('click', () => {
           const v = list[parseInt(el.dataset.playVid, 10)];
-          if (!v) return;
-          const ytId = v.id || v.ytId || (v.url && (v.url.match(/(?:v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/) || [])[1]) || '';
-          if (!ytId) return;
-          document.getElementById('mVidFrameWrap').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(ytId)}?autoplay=1" style="width:100%;height:100%;border:0;" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
-          document.getElementById('mVidTitle').textContent = pick(v, 'title');
-          document.getElementById('mVidModal').classList.add('open');
+          if (v) openVideoPlayer(v);
         });
       });
+    }
+
+    function openVideoPlayer(v) {
+      if (!v) return;
+      const wrap = document.getElementById('mVidFrameWrap');
+      if (v.mp4) {
+        wrap.innerHTML = `<video src="${esc(v.mp4)}" poster="${esc(v.thumb || 'assets/brand/homepage-clip-poster.png')}" controls autoplay playsinline style="width:100%;height:100%;background:#000;display:block;"></video>`;
+      } else {
+        const ytId = v.id || v.ytId || (v.url && (v.url.match(/(?:v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/) || [])[1]) || '';
+        if (!ytId) return;
+        wrap.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(ytId)}?autoplay=1" style="width:100%;height:100%;border:0;" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
+      }
+      document.getElementById('mVidTitle').textContent = pick(v, 'title');
+      document.getElementById('mVidModal').classList.add('open');
     }
 
     function openLightbox(items, index) {
@@ -1833,11 +1842,7 @@
         mv.querySelectorAll('[data-home-vid]').forEach(btn => {
           btn.addEventListener('click', () => {
             const v = topVids[parseInt(btn.dataset.homeVid, 10)];
-            const ytId = v && (v.id || v.ytId);
-            if (!ytId) return;
-            document.getElementById('mVidFrameWrap').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(ytId)}?autoplay=1" style="width:100%;height:100%;border:0;" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
-            document.getElementById('mVidTitle').textContent = pick(v,'title');
-            document.getElementById('mVidModal').classList.add('open');
+            if (v) openVideoPlayer(v);
           });
         });
       }
@@ -1985,13 +1990,7 @@
       });
       state.videos.forEach(v => {
         if (!q || [v.titleEn, v.titlePa, v.descEn, v.topic].join(' ').toLowerCase().includes(q)) {
-          const ytId = v.id || v.ytId || '';
-          matches.push({ kind: 'Video', ico: 'ico-play', title: pick(v,'title'), sub: v.date || v.year || 'Video Archive', action: () => {
-            if (!ytId) return;
-            document.getElementById('mVidFrameWrap').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(ytId)}?autoplay=1" style="width:100%;height:100%;border:0;" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
-            document.getElementById('mVidTitle').textContent = pick(v,'title');
-            document.getElementById('mVidModal').classList.add('open');
-          }});
+          matches.push({ kind: v.mp4 ? 'Archival Film' : 'Video', ico: 'ico-play', title: pick(v,'title'), sub: v.date || v.year || 'Video Archive', action: () => openVideoPlayer(v) });
         }
       });
       const shown = matches.slice(0, 20);
